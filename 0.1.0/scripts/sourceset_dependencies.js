@@ -1,0 +1,1 @@
+sourceset_dependencies = '{":neomaps-core/main":[],":neomaps-core/release":[],":neomaps-geocoding/main":[],":neomaps-geocoding/release":[],":neomaps-map-compose/main":[],":neomaps-map-compose/release":[],":neomaps-map/main":[],":neomaps-map/release":[]}'
