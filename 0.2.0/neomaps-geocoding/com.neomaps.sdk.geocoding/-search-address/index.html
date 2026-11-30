@@ -1,0 +1,404 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>SearchAddress</title>
+<link href="../../../images/logo-icon.svg" rel="icon" type="image/svg"><script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../../ui-kit/ui-kit.min.js" defer></script></head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+<a class="library-name--link" href="../../../index.html" tabindex="1">
+                    NeoMaps SDK
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">0.2.0
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true" data-filter=":neomaps-geocoding/main">androidJvm</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":neomaps-geocoding/main" data-filter=":neomaps-geocoding/main">
+                                <span class="checkbox--icon"></span>
+                                androidJvm
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config="{&quot;defaultSize&quot;: 280, &quot;minSize&quot;: 200, &quot;maxSize&quot;: 400}">
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    NeoMaps SDK
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="classlike" id="content" pageids="neomaps-geocoding::com.neomaps.sdk.geocoding/SearchAddress///PointingToDeclaration//1231628798">
+  <div class="breadcrumbs"><a href="../../index.html">neomaps-geocoding</a><span class="delimiter">/</span><a href="../index.html">com.neomaps.sdk.geocoding</a><span class="delimiter">/</span><span class="current">SearchAddress</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Search</span><wbr><span><span>Address</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="index.html">SearchAddress</a></div><p class="paragraph">The API's data for a point, as sent, in one language. A part the API doesn't have is null, including when it has it only in the other language.</p><p class="paragraph">The <code class="lang-kotlin">national</code> fields come from a different data set from the others, and can disagree with them: they can describe a nearby address rather than the point itself. The <code class="lang-kotlin">Id</code> fields are the API's own IDs, the same in both languages.</p></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="TYPE">
+        <h2 class="tableheader">Types</h2>
+        <div class="table"><a data-name="-1915060051%2FClasslikes%2F1231628798" anchor-label="FormatStyle" id="-1915060051%2FClasslikes%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-format-style/index.html"><span>Format</span><wbr><span><span>Style</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1915060051%2FClasslikes%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">sealed </span><span class="token keyword">class </span><a href="-format-style/index.html">FormatStyle</a></div><div class="brief "><p class="paragraph">Which parts <a href="formatted-address.html">formattedAddress</a> joins. In Java, use <code class="lang-kotlin">FormatStyle.Long.INSTANCE</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="PROPERTY">
+        <h2 class="tableheader">Properties</h2>
+        <div class="table"><a data-name="-713080837%2FProperties%2F1231628798" anchor-label="city" id="-713080837%2FProperties%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="city.html"><span><span>city</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-713080837%2FProperties%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">val </span><a href="city.html">city</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The city the point is in.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1693751392%2FProperties%2F1231628798" anchor-label="cityId" id="-1693751392%2FProperties%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="city-id.html"><span>city</span><wbr><span><span>Id</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1693751392%2FProperties%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">val </span><a href="city-id.html">cityId</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The API's ID for <a href="../../../neomaps-geocoding/com.neomaps.sdk.geocoding/-search-address/--root--.html">city</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-714246472%2FProperties%2F1231628798" anchor-label="district" id="-714246472%2FProperties%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="district.html"><span><span>district</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-714246472%2FProperties%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">val </span><a href="district.html">district</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The district the point is in.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1481040669%2FProperties%2F1231628798" anchor-label="districtId" id="1481040669%2FProperties%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="district-id.html"><span>district</span><wbr><span><span>Id</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1481040669%2FProperties%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">val </span><a href="district-id.html">districtId</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The API's ID for <a href="../../../neomaps-geocoding/com.neomaps.sdk.geocoding/-search-address/--root--.html">district</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1481208888%2FProperties%2F1231628798" anchor-label="governorate" id="1481208888%2FProperties%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="governorate.html"><span><span>governorate</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1481208888%2FProperties%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">val </span><a href="governorate.html">governorate</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The governorate the point is in, between city and region.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1810268003%2FProperties%2F1231628798" anchor-label="governorateId" id="-1810268003%2FProperties%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="governorate-id.html"><span>governorate</span><wbr><span><span>Id</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1810268003%2FProperties%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">val </span><a href="governorate-id.html">governorateId</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The API's ID for <a href="../../../neomaps-geocoding/com.neomaps.sdk.geocoding/-search-address/--root--.html">governorate</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-747148299%2FProperties%2F1231628798" anchor-label="nationalBuildingName" id="-747148299%2FProperties%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="national-building-name.html"><span>national</span><wbr><span>Building</span><wbr><span><span>Name</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-747148299%2FProperties%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">val </span><a href="national-building-name.html">nationalBuildingName</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The building, from the national data set: a code such as <code class="lang-kotlin">RHOA7340</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1299125158%2FProperties%2F1231628798" anchor-label="nationalLocalityName" id="1299125158%2FProperties%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="national-locality-name.html"><span>national</span><wbr><span>Locality</span><wbr><span><span>Name</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1299125158%2FProperties%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">val </span><a href="national-locality-name.html">nationalLocalityName</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The district, from the national data set.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1089533990%2FProperties%2F1231628798" anchor-label="nationalOrder1Name" id="1089533990%2FProperties%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="national-order1-name.html"><span>national</span><wbr><span><span>Order1Name</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1089533990%2FProperties%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">val </span><a href="national-order1-name.html">nationalOrder1Name</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The region, from the national data set.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1017719177%2FProperties%2F1231628798" anchor-label="nationalStreetNameFull" id="-1017719177%2FProperties%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="national-street-name-full.html"><span>national</span><wbr><span>Street</span><wbr><span>Name</span><wbr><span><span>Full</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1017719177%2FProperties%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">val </span><a href="national-street-name-full.html">nationalStreetNameFull</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The street's full name, such as "Olaya Street", from the national data set.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1080238162%2FProperties%2F1231628798" anchor-label="region" id="1080238162%2FProperties%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="region.html"><span><span>region</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1080238162%2FProperties%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">val </span><a href="region.html">region</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The region the point is in.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-596079049%2FProperties%2F1231628798" anchor-label="regionId" id="-596079049%2FProperties%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="region-id.html"><span>region</span><wbr><span><span>Id</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-596079049%2FProperties%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">val </span><a href="region-id.html">regionId</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The API's ID for <a href="../../../neomaps-geocoding/com.neomaps.sdk.geocoding/-search-address/--root--.html">region</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2117844966%2FProperties%2F1231628798" anchor-label="road" id="2117844966%2FProperties%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="road.html"><span><span>road</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2117844966%2FProperties%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">val </span><a href="road.html">road</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The road's name.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="2116301755%2FFunctions%2F1231628798" anchor-label="equals" id="2116301755%2FFunctions%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="equals.html"><span><span>equals</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2116301755%2FFunctions%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">operator override </span><span class="token keyword">fun </span><a href="equals.html"><span class="token function">equals</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">other<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-514253937%2FFunctions%2F1231628798" anchor-label="formattedAddress" id="-514253937%2FFunctions%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="formatted-address.html"><span>formatted</span><wbr><span><span>Address</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-514253937%2FFunctions%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-overloads/index.html"><span class="token annotation builtin">JvmOverloads</span></a></div></div><span class="token keyword">fun </span><a href="formatted-address.html"><span class="token function">formattedAddress</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">style<span class="token operator">: </span><a href="-format-style/index.html">SearchAddress.FormatStyle</a><span class="token operator"> = </span>FormatStyle.Medium</span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Joins the parts of <a href="formatted-address.html">style</a>, smallest first, skipping missing ones. Null if none are left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1341995317%2FFunctions%2F1231628798" anchor-label="hashCode" id="-1341995317%2FFunctions%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="hash-code.html"><span>hash</span><wbr><span><span>Code</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1341995317%2FFunctions%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">fun </span><a href="hash-code.html"><span class="token function">hashCode</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1520161382%2FFunctions%2F1231628798" anchor-label="toString" id="-1520161382%2FFunctions%2F1231628798" data-filterable-set=":neomaps-geocoding/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-geocoding/main" data-filterable-set=":neomaps-geocoding/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="to-string.html"><span>to</span><wbr><span><span>String</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1520161382%2FFunctions%2F1231628798"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-geocoding/main"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">fun </span><a href="to-string.html"><span class="token function">toString</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,509 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>NeoMapsNavigationViewportDataSource</title>
+<link href="../../../images/logo-icon.svg" rel="icon" type="image/svg"><script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../../ui-kit/ui-kit.min.js" defer></script></head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+<a class="library-name--link" href="../../../index.html" tabindex="1">
+                    NeoMaps SDK
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">0.2.0
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true" data-filter=":neomaps-ui-maps/main">androidJvm</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":neomaps-ui-maps/main" data-filter=":neomaps-ui-maps/main">
+                                <span class="checkbox--icon"></span>
+                                androidJvm
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config="{&quot;defaultSize&quot;: 280, &quot;minSize&quot;: 200, &quot;maxSize&quot;: 400}">
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    NeoMaps SDK
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="classlike" id="content" pageids="neomaps-ui-maps::com.neomaps.sdk.ui.maps.camera.data/NeoMapsNavigationViewportDataSource///PointingToDeclaration//-866331159">
+  <div class="breadcrumbs"><a href="../../index.html">neomaps-ui-maps</a><span class="delimiter">/</span><a href="../index.html">com.neomaps.sdk.ui.maps.camera.data</a><span class="delimiter">/</span><span class="current">NeoMapsNavigationViewportDataSource</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Neo</span><wbr><span>Maps</span><wbr><span>Navigation</span><wbr><span>Viewport</span><wbr><span>Data</span><wbr><span><span>Source</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/UiThread.html"><span class="token annotation builtin">UiThread</span></a></div></div><span class="token keyword">class </span><a href="index.html">NeoMapsNavigationViewportDataSource</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">map<span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-neo-map-controller/index.html">NeoMapController</a></span></span><span class="token punctuation">)</span> : <a href="../-viewport-data-source/index.html">ViewportDataSource</a></div><p class="paragraph">The frames a <code class="lang-kotlin">NavigationCamera</code> moves to, worked out from the route, its progress and the location, as Mapbox's <code class="lang-kotlin">MapboxNavigationViewportDataSource</code>.</p><p class="paragraph">Give it data with <a href="on-route-changed.html">onRouteChanged</a>, <a href="on-route-progress-changed.html">onRouteProgressChanged</a> and <a href="on-location-changed.html">onLocationChanged</a>, then call <a href="evaluate.html">evaluate</a> to work out new frames and pass them on. Call <a href="evaluate.html">evaluate</a> after any change: data, paddings, overrides or <a href="options.html">options</a>.</p><p class="paragraph"><strong>Following:</strong> the location is drawn at the bottom centre of <a href="following-padding.html">followingPadding</a> (see <a href="../-following-frame-options/focal-point.html">FollowingFrameOptions.focalPoint</a>), and the zoom shows the rest of the current step inside it, between <a href="../-following-frame-options/min-zoom.html">FollowingFrameOptions.minZoom</a> and <a href="../-following-frame-options/max-zoom.html">FollowingFrameOptions.maxZoom</a>; without a route, the zoom is the highest. The frame's padding isn't <a href="following-padding.html">followingPadding</a> but a padding that leaves only that point, so the camera tilts around it. Set a padding in any other camera move made after following, or the map's centre stays there. Points below that point on screen can't be framed and are left out.</p><p class="paragraph"><strong>Near a manoeuvre</strong> (see <a href="../-following-frame-options/pitch-near-maneuvers.html">FollowingFrameOptions.pitchNearManeuvers</a>) the frame is flat and also shows the road after the turn (<a href="../-following-frame-options/frame-geometry-after-maneuver.html">FollowingFrameOptions.frameGeometryAfterManeuver</a>). With <a href="../-following-frame-options/maximize-viewable-geometry-when-pitch-zero.html">FollowingFrameOptions.maximizeViewableGeometryWhenPitchZero</a>, it's then centred on what it frames, with <a href="following-padding.html">followingPadding</a> as its padding, rather than on the location.</p><p class="paragraph"><strong>Overview:</strong> the rest of the route, inside <a href="overview-padding.html">overviewPadding</a>, facing north and flat.</p><p class="paragraph">Every value can be overridden: an override is used instead of the worked-out value until it's set back to null.</p></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="CONSTRUCTOR">
+        <h2 class="tableheader">Constructors</h2>
+        <div class="table"><a data-name="-1285596841%2FConstructors%2F-866331159" anchor-label="NeoMapsNavigationViewportDataSource" id="-1285596841%2FConstructors%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-togglable="CONSTRUCTOR" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-neo-maps-navigation-viewport-data-source.html"><span>Neo</span><wbr><span>Maps</span><wbr><span>Navigation</span><wbr><span>Viewport</span><wbr><span>Data</span><wbr><span><span>Source</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1285596841%2FConstructors%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">map<span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-neo-map-controller/index.html">NeoMapController</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="PROPERTY">
+        <h2 class="tableheader">Properties</h2>
+        <div class="table"><a data-name="1829182019%2FProperties%2F-866331159" anchor-label="followingPadding" id="1829182019%2FProperties%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="following-padding.html"><span>following</span><wbr><span><span>Padding</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1829182019%2FProperties%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">var </span><a href="following-padding.html">followingPadding</a><span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-edge-insets/index.html">EdgeInsets</a></div><div class="brief "><p class="paragraph">The area, in pixels from the map view's edges, that the following frame fits into. Defaults to none.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2053347673%2FProperties%2F-866331159" anchor-label="options" id="2053347673%2FProperties%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="options.html"><span><span>options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2053347673%2FProperties%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">val </span><a href="options.html">options</a><span class="token operator">: </span><a href="../-neo-maps-navigation-viewport-data-source-options/index.html">NeoMapsNavigationViewportDataSourceOptions</a></div><div class="brief "><p class="paragraph">Options for the frames. Changes apply at the next <a href="evaluate.html">evaluate</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1536979233%2FProperties%2F-866331159" anchor-label="overviewPadding" id="-1536979233%2FProperties%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="overview-padding.html"><span>overview</span><wbr><span><span>Padding</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1536979233%2FProperties%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">var </span><a href="overview-padding.html">overviewPadding</a><span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-edge-insets/index.html">EdgeInsets</a></div><div class="brief "><p class="paragraph">The area, in pixels from the map view's edges, that the overview fits into. Defaults to none.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="-1102390451%2FFunctions%2F-866331159" anchor-label="additionalPointsToFrameForFollowing" id="-1102390451%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="additional-points-to-frame-for-following.html"><span>additional</span><wbr><span>Points</span><wbr><span>To</span><wbr><span>Frame</span><wbr><span>For</span><wbr><span><span>Following</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1102390451%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="additional-points-to-frame-for-following.html"><span class="token function">additionalPointsToFrameForFollowing</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">points<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="../../../neomaps-core/com.neomaps.sdk/-coordinate/index.html">Coordinate</a><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">More points to fit in the following frame.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="219517579%2FFunctions%2F-866331159" anchor-label="additionalPointsToFrameForOverview" id="219517579%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="additional-points-to-frame-for-overview.html"><span>additional</span><wbr><span>Points</span><wbr><span>To</span><wbr><span>Frame</span><wbr><span>For</span><wbr><span><span>Overview</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="219517579%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="additional-points-to-frame-for-overview.html"><span class="token function">additionalPointsToFrameForOverview</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">points<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="../../../neomaps-core/com.neomaps.sdk/-coordinate/index.html">Coordinate</a><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">More points to fit in the overview frame.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1610340308%2FFunctions%2F-866331159" anchor-label="clearFollowingOverrides" id="1610340308%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="clear-following-overrides.html"><span>clear</span><wbr><span>Following</span><wbr><span><span>Overrides</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1610340308%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="clear-following-overrides.html"><span class="token function">clearFollowingOverrides</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Removes the following frame's overrides.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-707138750%2FFunctions%2F-866331159" anchor-label="clearOverviewOverrides" id="-707138750%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="clear-overview-overrides.html"><span>clear</span><wbr><span>Overview</span><wbr><span><span>Overrides</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-707138750%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="clear-overview-overrides.html"><span class="token function">clearOverviewOverrides</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Removes the overview frame's overrides.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="667568381%2FFunctions%2F-866331159" anchor-label="clearRouteData" id="667568381%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="clear-route-data.html"><span>clear</span><wbr><span>Route</span><wbr><span><span>Data</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="667568381%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="clear-route-data.html"><span class="token function">clearRouteData</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Forgets the route and its progress, as when a trip ends. The camera then frames the location alone.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-946960886%2FFunctions%2F-866331159" anchor-label="evaluate" id="-946960886%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="evaluate.html"><span><span>evaluate</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-946960886%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="evaluate.html"><span class="token function">evaluate</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Works out new frames from the data, the paddings, the overrides and <a href="options.html">options</a>, and passes them on if they changed. Waits for the map view to have a size.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1895042788%2FFunctions%2F-866331159" anchor-label="followingBearingPropertyOverride" id="1895042788%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="following-bearing-property-override.html"><span>following</span><wbr><span>Bearing</span><wbr><span>Property</span><wbr><span><span>Override</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1895042788%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="following-bearing-property-override.html"><span class="token function">followingBearingPropertyOverride</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Uses <a href="following-bearing-property-override.html">value</a> as the following frame's bearing until set back to null.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2835157%2FFunctions%2F-866331159" anchor-label="followingCenterPropertyOverride" id="-2835157%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="following-center-property-override.html"><span>following</span><wbr><span>Center</span><wbr><span>Property</span><wbr><span><span>Override</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2835157%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="following-center-property-override.html"><span class="token function">followingCenterPropertyOverride</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="../../../neomaps-core/com.neomaps.sdk/-coordinate/index.html">Coordinate</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Uses <a href="following-center-property-override.html">value</a> as the following frame's centre until set back to null.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-641136430%2FFunctions%2F-866331159" anchor-label="followingPitchPropertyOverride" id="-641136430%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="following-pitch-property-override.html"><span>following</span><wbr><span>Pitch</span><wbr><span>Property</span><wbr><span><span>Override</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-641136430%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="following-pitch-property-override.html"><span class="token function">followingPitchPropertyOverride</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Uses <a href="following-pitch-property-override.html">value</a> as the following frame's pitch until set back to null.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-635536879%2FFunctions%2F-866331159" anchor-label="followingZoomPropertyOverride" id="-635536879%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="following-zoom-property-override.html"><span>following</span><wbr><span>Zoom</span><wbr><span>Property</span><wbr><span><span>Override</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-635536879%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="following-zoom-property-override.html"><span class="token function">followingZoomPropertyOverride</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Uses <a href="following-zoom-property-override.html">value</a> as the following frame's zoom until set back to null.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="16636689%2FFunctions%2F-866331159" anchor-label="getViewportData" id="16636689%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-viewport-data.html"><span>get</span><wbr><span>Viewport</span><wbr><span><span>Data</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="16636689%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">fun </span><a href="get-viewport-data.html"><span class="token function">getViewportData</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../-viewport-data/index.html">ViewportData</a></div><div class="brief "><p class="paragraph">The latest frames. Until a following frame has been worked out from data, it holds only what's known: the overrides and the location, so the camera keeps the rest.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1920835324%2FFunctions%2F-866331159" anchor-label="onDestroy" id="1920835324%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-destroy.html"><span>on</span><wbr><span><span>Destroy</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1920835324%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="on-destroy.html"><span class="token function">onDestroy</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Stops a pending <a href="evaluate.html">evaluate</a>. Call when the data source is no longer used.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1331728004%2FFunctions%2F-866331159" anchor-label="onLocationChanged" id="-1331728004%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-location-changed.html"><span>on</span><wbr><span>Location</span><wbr><span><span>Changed</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1331728004%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="on-location-changed.html"><span class="token function">onLocationChanged</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">location<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/location/Location.html">Location</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Call with each new location: it's framed, and its course turns the following camera.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2119687426%2FFunctions%2F-866331159" anchor-label="onRouteChanged" id="-2119687426%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-route-changed.html"><span>on</span><wbr><span>Route</span><wbr><span><span>Changed</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2119687426%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="on-route-changed.html"><span class="token function">onRouteChanged</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">route<span class="token operator">: </span><a href="../../../neomaps-directions/com.neomaps.sdk.directions/-navigation-route/index.html">NavigationRoute</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Call when the primary route changes, to frame it.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-426850134%2FFunctions%2F-866331159" anchor-label="onRouteProgressChanged" id="-426850134%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-route-progress-changed.html"><span>on</span><wbr><span>Route</span><wbr><span>Progress</span><wbr><span><span>Changed</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-426850134%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="on-route-progress-changed.html"><span class="token function">onRouteProgressChanged</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">routeProgress<span class="token operator">: </span><a href="../../../neomaps-directions/com.neomaps.sdk.directions/-route-progress/index.html">RouteProgress</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Call with each progress, after <a href="on-route-changed.html">onRouteChanged</a>, to frame the road ahead on the current step when following and only the rest of the route in the overview.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1746433408%2FFunctions%2F-866331159" anchor-label="overviewBearingPropertyOverride" id="-1746433408%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="overview-bearing-property-override.html"><span>overview</span><wbr><span>Bearing</span><wbr><span>Property</span><wbr><span><span>Override</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1746433408%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="overview-bearing-property-override.html"><span class="token function">overviewBearingPropertyOverride</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Uses <a href="overview-bearing-property-override.html">value</a> as the overview frame's bearing until set back to null.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1639993657%2FFunctions%2F-866331159" anchor-label="overviewCenterPropertyOverride" id="-1639993657%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="overview-center-property-override.html"><span>overview</span><wbr><span>Center</span><wbr><span>Property</span><wbr><span><span>Override</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1639993657%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="overview-center-property-override.html"><span class="token function">overviewCenterPropertyOverride</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="../../../neomaps-core/com.neomaps.sdk/-coordinate/index.html">Coordinate</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Uses <a href="overview-center-property-override.html">value</a> as the overview frame's centre until set back to null.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="257866606%2FFunctions%2F-866331159" anchor-label="overviewPitchPropertyOverride" id="257866606%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="overview-pitch-property-override.html"><span>overview</span><wbr><span>Pitch</span><wbr><span>Property</span><wbr><span><span>Override</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="257866606%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="overview-pitch-property-override.html"><span class="token function">overviewPitchPropertyOverride</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Uses <a href="overview-pitch-property-override.html">value</a> as the overview frame's pitch until set back to null.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1610220533%2FFunctions%2F-866331159" anchor-label="overviewZoomPropertyOverride" id="1610220533%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="overview-zoom-property-override.html"><span>overview</span><wbr><span>Zoom</span><wbr><span>Property</span><wbr><span><span>Override</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1610220533%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="overview-zoom-property-override.html"><span class="token function">overviewZoomPropertyOverride</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Uses <a href="overview-zoom-property-override.html">value</a> as the overview frame's zoom until set back to null.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-526709601%2FFunctions%2F-866331159" anchor-label="registerUpdateObserver" id="-526709601%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="register-update-observer.html"><span>register</span><wbr><span>Update</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-526709601%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">fun </span><a href="register-update-observer.html"><span class="token function">registerUpdateObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">viewportDataSourceUpdateObserver<span class="token operator">: </span><a href="../-viewport-data-source-update-observer/index.html">ViewportDataSourceUpdateObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Calls <a href="../-viewport-data-source/register-update-observer.html">viewportDataSourceUpdateObserver</a> now with the latest frames, then with each new frame.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2087784422%2FFunctions%2F-866331159" anchor-label="unregisterUpdateObserver" id="2087784422%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="unregister-update-observer.html"><span>unregister</span><wbr><span>Update</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2087784422%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">fun </span><a href="unregister-update-observer.html"><span class="token function">unregisterUpdateObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">viewportDataSourceUpdateObserver<span class="token operator">: </span><a href="../-viewport-data-source-update-observer/index.html">ViewportDataSourceUpdateObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Stops calls to <a href="../-viewport-data-source/unregister-update-observer.html">viewportDataSourceUpdateObserver</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
