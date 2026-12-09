@@ -1,0 +1,659 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>NeoMapsNavigation</title>
+<link href="../../../images/logo-icon.svg" rel="icon" type="image/svg"><script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../../ui-kit/ui-kit.min.js" defer></script></head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+<a class="library-name--link" href="../../../index.html" tabindex="1">
+                    NeoMaps SDK
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">0.3.0
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true" data-filter=":neomaps-navigation/main">androidJvm</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":neomaps-navigation/main" data-filter=":neomaps-navigation/main">
+                                <span class="checkbox--icon"></span>
+                                androidJvm
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config="{&quot;defaultSize&quot;: 280, &quot;minSize&quot;: 200, &quot;maxSize&quot;: 400}">
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    NeoMaps SDK
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="classlike" id="content" pageids="neomaps-navigation::com.neomaps.sdk.navigation/NeoMapsNavigation///PointingToDeclaration//-1520496457">
+  <div class="breadcrumbs"><a href="../../index.html">neomaps-navigation</a><span class="delimiter">/</span><a href="../index.html">com.neomaps.sdk.navigation</a><span class="delimiter">/</span><span class="current">NeoMapsNavigation</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Neo</span><wbr><span>Maps</span><wbr><span><span>Navigation</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/UiThread.html"><span class="token annotation builtin">UiThread</span></a></div></div><span class="token keyword">class </span><a href="index.html">NeoMapsNavigation</a></div><p class="paragraph">Turn-by-turn navigation along a route from <code class="lang-kotlin">neomaps-directions</code>, as Mapbox's <code class="lang-kotlin">MapboxNavigation</code>. Create one with <a href="-companion/create.html">create</a>, set routes with <a href="set-navigation-routes.html">setNavigationRoutes</a> and start a trip session with <a href="start-trip-session.html">startTripSession</a>. While the session runs, each location is matched to the primary route: observers get the location to show, the progress, the instructions, leaving the route and arriving, and leaving the route requests a new one.</p><p class="paragraph">Call everything on the main thread; observers are called there too. Call <a href="on-destroy.html">onDestroy</a> when done.</p><p class="paragraph">To move the puck, pass <a href="../-location-matcher-result/enhanced-location.html">LocationMatcherResult.enhancedLocation</a> to a <code class="lang-kotlin">NavigationLocationProvider</code> set on the map; to shorten the route line as the driver goes, pass the progress to the route line.</p></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="TYPE">
+        <h2 class="tableheader">Types</h2>
+        <div class="table"><a data-name="2057917227%2FClasslikes%2F-1520496457" anchor-label="Companion" id="2057917227%2FClasslikes%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-companion/index.html"><span><span>Companion</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2057917227%2FClasslikes%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">object </span><a href="-companion/index.html">Companion</a></div><div class="brief "><p class="paragraph">Creates <a href="index.html">NeoMapsNavigation</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="PROPERTY">
+        <h2 class="tableheader">Properties</h2>
+        <div class="table"><a data-name="-1293307846%2FProperties%2F-1520496457" anchor-label="navigationOptions" id="-1293307846%2FProperties%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="navigation-options.html"><span>navigation</span><wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1293307846%2FProperties%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">val </span><a href="navigation-options.html">navigationOptions</a><span class="token operator">: </span><a href="../-navigation-options/index.html">NavigationOptions</a></div><div class="brief "><p class="paragraph">The options it was created with.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="831161442%2FProperties%2F-1520496457" anchor-label="replayer" id="831161442%2FProperties%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="replayer.html"><span><span>replayer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="831161442%2FProperties%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">val </span><a href="replayer.html">replayer</a><span class="token operator">: </span><a href="../-neo-maps-replayer/index.html">NeoMapsReplayer</a></div><div class="brief "><p class="paragraph">Controls the simulated drive of <a href="start-replay-trip-session.html">startReplayTripSession</a>, such as its speed.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1372949720%2FProperties%2F-1520496457" anchor-label="routeRefreshController" id="-1372949720%2FProperties%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="route-refresh-controller.html"><span>route</span><wbr><span>Refresh</span><wbr><span><span>Controller</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1372949720%2FProperties%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">val </span><a href="route-refresh-controller.html">routeRefreshController</a><span class="token operator">: </span><a href="../-route-refresh-controller/index.html">RouteRefreshController</a></div><div class="brief "><p class="paragraph">Refreshes the primary route during a trip: fresh traffic and travel times, and the closed roads ahead, every <a href="../-route-refresh-options/interval-millis.html">RouteRefreshOptions.intervalMillis</a>, as Mapbox's.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="170413968%2FFunctions%2F-1520496457" anchor-label="getAlternativeMetadataFor" id="170413968%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-alternative-metadata-for.html"><span>get</span><wbr><span>Alternative</span><wbr><span>Metadata</span><wbr><span><span>For</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="170413968%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="get-alternative-metadata-for.html"><span class="token function">getAlternativeMetadataFor</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">navigationRoute<span class="token operator">: </span><a href="../../../neomaps-directions/com.neomaps.sdk.directions/-navigation-route/index.html">NavigationRoute</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../../../neomaps-directions/com.neomaps.sdk.directions/-alternative-route-metadata/index.html">AlternativeRouteMetadata</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Where <a href="get-alternative-metadata-for.html">navigationRoute</a> leaves the primary route, and how long it is from there, if it's one of the alternatives now. Pass it to the route line, which then draws the alternative only from there, as in Mapbox:</p></div><div class="symbol monospace"><span class="token keyword">fun </span><a href="get-alternative-metadata-for.html"><span class="token function">getAlternativeMetadataFor</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">navigationRoutes<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="../../../neomaps-directions/com.neomaps.sdk.directions/-navigation-route/index.html">NavigationRoute</a><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="../../../neomaps-directions/com.neomaps.sdk.directions/-alternative-route-metadata/index.html">AlternativeRouteMetadata</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">The metadata of those of <a href="get-alternative-metadata-for.html">navigationRoutes</a> that are alternatives now; see the overload for one route.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1720648112%2FFunctions%2F-1520496457" anchor-label="getNavigationRoutes" id="1720648112%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-navigation-routes.html"><span>get</span><wbr><span>Navigation</span><wbr><span><span>Routes</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1720648112%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="get-navigation-routes.html"><span class="token function">getNavigationRoutes</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="../../../neomaps-directions/com.neomaps.sdk.directions/-navigation-route/index.html">NavigationRoute</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">The routes now: the primary first, then the alternatives the driver hasn't passed and can follow.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1636891846%2FFunctions%2F-1520496457" anchor-label="getRerouteController" id="-1636891846%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-reroute-controller.html"><span>get</span><wbr><span>Reroute</span><wbr><span><span>Controller</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1636891846%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="get-reroute-controller.html"><span class="token function">getRerouteController</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../-reroute-controller/index.html">RerouteController</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Requests new routes when the driver leaves the route; null while rerouting is turned off.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="948369934%2FFunctions%2F-1520496457" anchor-label="getTripSessionState" id="948369934%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-trip-session-state.html"><span>get</span><wbr><span>Trip</span><wbr><span>Session</span><wbr><span><span>State</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="948369934%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="get-trip-session-state.html"><span class="token function">getTripSessionState</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../-trip-session-state/index.html">TripSessionState</a></div><div class="brief "><p class="paragraph">Whether a trip session is running.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1846997793%2FFunctions%2F-1520496457" anchor-label="isRerouteEnabled" id="1846997793%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-reroute-enabled.html"><span>is</span><wbr><span>Reroute</span><wbr><span><span>Enabled</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1846997793%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="is-reroute-enabled.html"><span class="token function">isRerouteEnabled</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph">Whether automatic rerouting is on.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-717832231%2FFunctions%2F-1520496457" anchor-label="isRunningForegroundService" id="-717832231%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-running-foreground-service.html"><span>is</span><wbr><span>Running</span><wbr><span>Foreground</span><wbr><span><span>Service</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-717832231%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="is-running-foreground-service.html"><span class="token function">isRunningForegroundService</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph">Whether the trip session runs with the foreground service, as Mapbox's.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-284834519%2FFunctions%2F-1520496457" anchor-label="onDestroy" id="-284834519%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-destroy.html"><span>on</span><wbr><span><span>Destroy</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-284834519%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="on-destroy.html"><span class="token function">onDestroy</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Stops the trip session, removes every observer and frees the engine. Nothing works afterwards.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="445344547%2FFunctions%2F-1520496457" anchor-label="registerArrivalObserver" id="445344547%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="register-arrival-observer.html"><span>register</span><wbr><span>Arrival</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="445344547%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="register-arrival-observer.html"><span class="token function">registerArrivalObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">arrivalObserver<span class="token operator">: </span><a href="../-arrival-observer/index.html">ArrivalObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Starts telling <a href="register-arrival-observer.html">arrivalObserver</a> when the driver reaches the destination.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="282293461%2FFunctions%2F-1520496457" anchor-label="registerBannerInstructionsObserver" id="282293461%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="register-banner-instructions-observer.html"><span>register</span><wbr><span>Banner</span><wbr><span>Instructions</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="282293461%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="register-banner-instructions-observer.html"><span class="token function">registerBannerInstructionsObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">bannerInstructionsObserver<span class="token operator">: </span><a href="../-banner-instructions-observer/index.html">BannerInstructionsObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Starts sending banners to <a href="register-banner-instructions-observer.html">bannerInstructionsObserver</a>, beginning with the one shown now.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-399481707%2FFunctions%2F-1520496457" anchor-label="registerLocationObserver" id="-399481707%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="register-location-observer.html"><span>register</span><wbr><span>Location</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-399481707%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="register-location-observer.html"><span class="token function">registerLocationObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">locationObserver<span class="token operator">: </span><a href="../-location-observer/index.html">LocationObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Starts sending locations to <a href="register-location-observer.html">locationObserver</a>, beginning with the last ones at once.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1730264971%2FFunctions%2F-1520496457" anchor-label="registerOffRouteObserver" id="-1730264971%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="register-off-route-observer.html"><span>register</span><wbr><span>Off</span><wbr><span>Route</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1730264971%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="register-off-route-observer.html"><span class="token function">registerOffRouteObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">offRouteObserver<span class="token operator">: </span><a href="../-off-route-observer/index.html">OffRouteObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Starts telling <a href="register-off-route-observer.html">offRouteObserver</a> when the driver leaves the route, beginning with the state now.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1120035241%2FFunctions%2F-1520496457" anchor-label="registerRouteProgressObserver" id="1120035241%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="register-route-progress-observer.html"><span>register</span><wbr><span>Route</span><wbr><span>Progress</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1120035241%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="register-route-progress-observer.html"><span class="token function">registerRouteProgressObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">routeProgressObserver<span class="token operator">: </span><a href="../-route-progress-observer/index.html">RouteProgressObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Starts sending progress to <a href="register-route-progress-observer.html">routeProgressObserver</a>, beginning with the last progress at once.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1912443403%2FFunctions%2F-1520496457" anchor-label="registerRoutesObserver" id="-1912443403%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="register-routes-observer.html"><span>register</span><wbr><span>Routes</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1912443403%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="register-routes-observer.html"><span class="token function">registerRoutesObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">routesObserver<span class="token operator">: </span><a href="../-routes-observer/index.html">RoutesObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Starts telling <a href="register-routes-observer.html">routesObserver</a> when the routes change, beginning with the routes now if there are any.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-723064139%2FFunctions%2F-1520496457" anchor-label="registerTripSessionStateObserver" id="-723064139%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="register-trip-session-state-observer.html"><span>register</span><wbr><span>Trip</span><wbr><span>Session</span><wbr><span>State</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-723064139%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="register-trip-session-state-observer.html"><span class="token function">registerTripSessionStateObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">tripSessionStateObserver<span class="token operator">: </span><a href="../-trip-session-state-observer/index.html">TripSessionStateObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Starts telling <a href="register-trip-session-state-observer.html">tripSessionStateObserver</a> when the trip session starts or stops, beginning with the state now.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1140753305%2FFunctions%2F-1520496457" anchor-label="registerVoiceInstructionsObserver" id="-1140753305%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="register-voice-instructions-observer.html"><span>register</span><wbr><span>Voice</span><wbr><span>Instructions</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1140753305%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="register-voice-instructions-observer.html"><span class="token function">registerVoiceInstructionsObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">voiceInstructionsObserver<span class="token operator">: </span><a href="../-voice-instructions-observer/index.html">VoiceInstructionsObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Starts sending voice instructions to <a href="register-voice-instructions-observer.html">voiceInstructionsObserver</a>, from the next one due.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="210558481%2FFunctions%2F-1520496457" anchor-label="setContinuousAlternativesEnabled" id="210558481%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-continuous-alternatives-enabled.html"><span>set</span><wbr><span>Continuous</span><wbr><span>Alternatives</span><wbr><span><span>Enabled</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="210558481%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="set-continuous-alternatives-enabled.html"><span class="token function">setContinuousAlternativesEnabled</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">enabled<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Turns fresh alternatives during a trip on or off, as Mapbox's: every <a href="../-route-alternatives-options/interval-millis.html">RouteAlternativesOptions.intervalMillis</a>, routes from the driver to the destination are requested, the primary stays and the others replace the alternatives (<a href="../-routes-extra/-r-o-u-t-e-s_-u-p-d-a-t-e_-r-e-a-s-o-n_-a-l-t-e-r-n-a-t-i-v-e.html">RoutesExtra.ROUTES_UPDATE_REASON_ALTERNATIVE</a>). Only for trips whose route request asked for alternatives. On by default; turning it off stops a request in flight.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1473001549%2FFunctions%2F-1520496457" anchor-label="setNavigationRoutes" id="-1473001549%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-navigation-routes.html"><span>set</span><wbr><span>Navigation</span><wbr><span><span>Routes</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1473001549%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="set-navigation-routes.html"><span class="token function">setNavigationRoutes</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">routes<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="../../../neomaps-directions/com.neomaps.sdk.directions/-navigation-route/index.html">NavigationRoute</a><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Sets the routes to follow: the first is the primary, the rest alternatives. An empty list clears them, and the trip session goes on without a route. Observers of routes get them at once.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1774250212%2FFunctions%2F-1520496457" anchor-label="setRerouteEnabled" id="-1774250212%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-reroute-enabled.html"><span>set</span><wbr><span>Reroute</span><wbr><span><span>Enabled</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1774250212%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="set-reroute-enabled.html"><span class="token function">setRerouteEnabled</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">enabled<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Turns automatic rerouting on or off. Turning it off stops a running request. On by default. Turned on again, it's the same controller, with its observers and options adapter.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1548175775%2FFunctions%2F-1520496457" anchor-label="setRerouteOptionsAdapter" id="1548175775%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-reroute-options-adapter.html"><span>set</span><wbr><span>Reroute</span><wbr><span>Options</span><wbr><span><span>Adapter</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1548175775%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="set-reroute-options-adapter.html"><span class="token function">setRerouteOptionsAdapter</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">rerouteOptionsAdapter<span class="token operator">: </span><a href="../-reroute-options-adapter/index.html">RerouteOptionsAdapter</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Changes the options of every reroute request, automatic or from <a href="../-reroute-controller/reroute.html">RerouteController.reroute</a>, before it's sent. Null, the default, sends them as they are. Kept while rerouting is turned off.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1164706619%2FFunctions%2F-1520496457" anchor-label="setTripNotificationInterceptor" id="1164706619%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-trip-notification-interceptor.html"><span>set</span><wbr><span>Trip</span><wbr><span>Notification</span><wbr><span><span>Interceptor</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1164706619%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="set-trip-notification-interceptor.html"><span class="token function">setTripNotificationInterceptor</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">interceptor<span class="token operator">: </span><a href="../-trip-notification-interceptor/index.html">TripNotificationInterceptor</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Changes the trip's notification before it's shown, or with null, stops changing it. Applies from the next time the notification is built.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1175280819%2FFunctions%2F-1520496457" anchor-label="startReplayTripSession" id="1175280819%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="start-replay-trip-session.html"><span>start</span><wbr><span>Replay</span><wbr><span>Trip</span><wbr><span><span>Session</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1175280819%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-overloads/index.html"><span class="token annotation builtin">JvmOverloads</span></a></div></div><span class="token keyword">fun </span><a href="start-replay-trip-session.html"><span class="token function">startReplayTripSession</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">withForegroundService<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator"> = </span><span class="token boolean">true</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Starts a simulated drive along the primary route instead of following the device, from its start, at the route's speeds, with a location every second; <a href="replayer.html">replayer</a> plays it faster or slower. At the destination it stands still until the session stops. Setting new routes carries on along the new primary route from where the car is, as Mapbox's replay does, or starts it again from its start if the car isn't on it. For testing and demos.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-290121556%2FFunctions%2F-1520496457" anchor-label="startTripSession" id="-290121556%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="start-trip-session.html"><span>start</span><wbr><span>Trip</span><wbr><span><span>Session</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-290121556%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/RequiresPermission.html"><span class="token annotation builtin">RequiresPermission</span></a><span class="token punctuation">(</span><span>anyOf<span class="token operator"> = </span><span class="token punctuation">[</span><span><span class="breakable-word"><span class="token string">"android.permission.ACCESS_COARSE_LOCATION"</span></span><span class="token punctuation">, </span></span><wbr><span><span class="breakable-word"><span class="token string">"android.permission.ACCESS_FINE_LOCATION"</span></span></span><wbr><span class="token punctuation">]</span></span><wbr><span class="token punctuation">)</span></div><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-overloads/index.html"><span class="token annotation builtin">JvmOverloads</span></a></div></div><span class="token keyword">fun </span><a href="start-trip-session.html"><span class="token function">startTripSession</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">withForegroundService<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator"> = </span><span class="token boolean">true</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Starts following the device's location, from <code class="lang-kotlin">DefaultLocationProvider</code>. The app must have the location permission first.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-576404939%2FFunctions%2F-1520496457" anchor-label="stopTripSession" id="-576404939%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="stop-trip-session.html"><span>stop</span><wbr><span>Trip</span><wbr><span><span>Session</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-576404939%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="stop-trip-session.html"><span class="token function">stopTripSession</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Stops following locations, and the foreground service if it runs. The routes stay set.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="844564156%2FFunctions%2F-1520496457" anchor-label="unregisterArrivalObserver" id="844564156%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="unregister-arrival-observer.html"><span>unregister</span><wbr><span>Arrival</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="844564156%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="unregister-arrival-observer.html"><span class="token function">unregisterArrivalObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">arrivalObserver<span class="token operator">: </span><a href="../-arrival-observer/index.html">ArrivalObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Stops telling <a href="unregister-arrival-observer.html">arrivalObserver</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-842176594%2FFunctions%2F-1520496457" anchor-label="unregisterBannerInstructionsObserver" id="-842176594%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="unregister-banner-instructions-observer.html"><span>unregister</span><wbr><span>Banner</span><wbr><span>Instructions</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-842176594%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="unregister-banner-instructions-observer.html"><span class="token function">unregisterBannerInstructionsObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">bannerInstructionsObserver<span class="token operator">: </span><a href="../-banner-instructions-observer/index.html">BannerInstructionsObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Stops sending banners to <a href="unregister-banner-instructions-observer.html">bannerInstructionsObserver</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="998473198%2FFunctions%2F-1520496457" anchor-label="unregisterLocationObserver" id="998473198%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="unregister-location-observer.html"><span>unregister</span><wbr><span>Location</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="998473198%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="unregister-location-observer.html"><span class="token function">unregisterLocationObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">locationObserver<span class="token operator">: </span><a href="../-location-observer/index.html">LocationObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Stops sending locations to <a href="unregister-location-observer.html">locationObserver</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-332310066%2FFunctions%2F-1520496457" anchor-label="unregisterOffRouteObserver" id="-332310066%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="unregister-off-route-observer.html"><span>unregister</span><wbr><span>Off</span><wbr><span>Route</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-332310066%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="unregister-off-route-observer.html"><span class="token function">unregisterOffRouteObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">offRouteObserver<span class="token operator">: </span><a href="../-off-route-observer/index.html">OffRouteObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Stops telling <a href="unregister-off-route-observer.html">offRouteObserver</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-481534014%2FFunctions%2F-1520496457" anchor-label="unregisterRouteProgressObserver" id="-481534014%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="unregister-route-progress-observer.html"><span>unregister</span><wbr><span>Route</span><wbr><span>Progress</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-481534014%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="unregister-route-progress-observer.html"><span class="token function">unregisterRouteProgressObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">routeProgressObserver<span class="token operator">: </span><a href="../-route-progress-observer/index.html">RouteProgressObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Stops sending progress to <a href="unregister-route-progress-observer.html">routeProgressObserver</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-419292210%2FFunctions%2F-1520496457" anchor-label="unregisterRoutesObserver" id="-419292210%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="unregister-routes-observer.html"><span>unregister</span><wbr><span>Routes</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-419292210%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="unregister-routes-observer.html"><span class="token function">unregisterRoutesObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">routesObserver<span class="token operator">: </span><a href="../-routes-observer/index.html">RoutesObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Stops telling <a href="unregister-routes-observer.html">routesObserver</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1007275506%2FFunctions%2F-1520496457" anchor-label="unregisterTripSessionStateObserver" id="-1007275506%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="unregister-trip-session-state-observer.html"><span>unregister</span><wbr><span>Trip</span><wbr><span>Session</span><wbr><span>State</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1007275506%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="unregister-trip-session-state-observer.html"><span class="token function">unregisterTripSessionStateObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">tripSessionStateObserver<span class="token operator">: </span><a href="../-trip-session-state-observer/index.html">TripSessionStateObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Stops telling <a href="unregister-trip-session-state-observer.html">tripSessionStateObserver</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="610029952%2FFunctions%2F-1520496457" anchor-label="unregisterVoiceInstructionsObserver" id="610029952%2FFunctions%2F-1520496457" data-filterable-set=":neomaps-navigation/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-navigation/main" data-filterable-set=":neomaps-navigation/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="unregister-voice-instructions-observer.html"><span>unregister</span><wbr><span>Voice</span><wbr><span>Instructions</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="610029952%2FFunctions%2F-1520496457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-navigation/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="unregister-voice-instructions-observer.html"><span class="token function">unregisterVoiceInstructionsObserver</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">voiceInstructionsObserver<span class="token operator">: </span><a href="../-voice-instructions-observer/index.html">VoiceInstructionsObserver</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Stops sending voice instructions to <a href="unregister-voice-instructions-observer.html">voiceInstructionsObserver</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

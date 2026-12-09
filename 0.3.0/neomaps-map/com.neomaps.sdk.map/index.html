@@ -1,0 +1,444 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>com.neomaps.sdk.map</title>
+<link href="../../images/logo-icon.svg" rel="icon" type="image/svg"><script>var pathToRoot = "../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../styles/style.css" rel="Stylesheet">
+<link href="../../styles/main.css" rel="Stylesheet">
+<link href="../../styles/prism.css" rel="Stylesheet">
+<link href="../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../ui-kit/ui-kit.min.js" defer></script></head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+<a class="library-name--link" href="../../index.html" tabindex="1">
+                    NeoMaps SDK
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">0.3.0
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true" data-filter=":neomaps-map/main">androidJvm</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":neomaps-map/main" data-filter=":neomaps-map/main">
+                                <span class="checkbox--icon"></span>
+                                androidJvm
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config="{&quot;defaultSize&quot;: 280, &quot;minSize&quot;: 200, &quot;maxSize&quot;: 400}">
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    NeoMaps SDK
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="package" id="content" pageids="neomaps-map::com.neomaps.sdk.map////PointingToDeclaration//-163725123">
+  <div class="breadcrumbs"><a href="../index.html">neomaps-map</a><span class="delimiter">/</span><span class="current">com.neomaps.sdk.map</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span><span>Package-level</span></span> <span><span>declarations</span></span></h1>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="TYPE">Types</button><button class="section-tab" data-togglable="FUNCTION,EXTENSION_FUNCTION">Functions</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="TYPE">
+        <h2 class="tableheader">Types</h2>
+        <div class="table"><a data-name="-1791879688%2FClasslikes%2F-163725123" anchor-label="BasemapStyle" id="-1791879688%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-basemap-style/index.html"><span>Basemap</span><wbr><span><span>Style</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1791879688%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-basemap-style/index.html">BasemapStyle</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-basemap-style/index.html">BasemapStyle</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">The NeoMaps basemaps. Labels follow <code class="lang-kotlin">NeoMaps.language</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-478141824%2FClasslikes%2F-163725123" anchor-label="CameraBoundsOptions" id="-478141824%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-camera-bounds-options/index.html"><span>Camera</span><wbr><span>Bounds</span><wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-478141824%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-camera-bounds-options/index.html">CameraBoundsOptions</a></div><div class="brief "><p class="paragraph">Limits for <a href="-neo-map-controller/set-bounds.html">NeoMapController.setBounds</a>. A value left null keeps the current limit.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="155035221%2FClasslikes%2F-163725123" anchor-label="CameraChanged" id="155035221%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-camera-changed/index.html"><span>Camera</span><wbr><span><span>Changed</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="155035221%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-camera-changed/index.html">CameraChanged</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>cameraState<span class="token operator">: </span><a href="-camera-state/index.html">CameraState</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">A camera change, reported to <a href="-neo-map-controller/subscribe-camera-changed.html">NeoMapController.subscribeCameraChanged</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-414119536%2FClasslikes%2F-163725123" anchor-label="CameraChangedCallback" id="-414119536%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-camera-changed-callback/index.html"><span>Camera</span><wbr><span>Changed</span><wbr><span><span>Callback</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-414119536%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-camera-changed-callback/index.html">CameraChangedCallback</a></div><div class="brief "><p class="paragraph">Called on every camera change; see <a href="-neo-map-controller/subscribe-camera-changed.html">NeoMapController.subscribeCameraChanged</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-148513365%2FClasslikes%2F-163725123" anchor-label="CameraOptions" id="-148513365%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-camera-options/index.html"><span>Camera</span><wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-148513365%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-camera-options/index.html">CameraOptions</a></div><div class="brief "><p class="paragraph">A camera to move to. A value left null keeps the current one. Build it with <a href="camera-options.html">cameraOptions</a> <code class="lang-kotlin">{ }</code> or <a href="-camera-options/-builder/index.html">Builder</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-663855848%2FClasslikes%2F-163725123" anchor-label="CameraState" id="-663855848%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-camera-state/index.html"><span>Camera</span><wbr><span><span>State</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-663855848%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-camera-state/index.html">CameraState</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>center<span class="token operator">: </span><a href="../../neomaps-core/com.neomaps.sdk/-coordinate/index.html">Coordinate</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>padding<span class="token operator">: </span><a href="-edge-insets/index.html">EdgeInsets</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>zoom<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>bearing<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>pitch<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Where the camera is. The values mean the same as in <a href="-camera-options/index.html">CameraOptions</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1756087894%2FClasslikes%2F-163725123" anchor-label="Cancelable" id="-1756087894%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-cancelable/index.html"><span><span>Cancelable</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1756087894%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-cancelable/index.html">Cancelable</a></div><div class="brief "><p class="paragraph">Stops something started earlier, such as a subscription or a camera animation.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="306121291%2FClasslikes%2F-163725123" anchor-label="EdgeInsets" id="306121291%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-edge-insets/index.html"><span>Edge</span><wbr><span><span>Insets</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="306121291%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-edge-insets/index.html">EdgeInsets</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>top<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>left<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>bottom<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>right<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Space at each edge of the map view, in pixels, such as camera padding.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-466216195%2FClasslikes%2F-163725123" anchor-label="ImageHolder" id="-466216195%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-image-holder/index.html"><span>Image</span><wbr><span><span>Holder</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-466216195%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-image-holder/index.html">ImageHolder</a> : <a href="https://developer.android.com/reference/kotlin/android/os/Parcelable.html">Parcelable</a></div><div class="brief "><p class="paragraph">An image, as a drawable resource or a <a href="https://developer.android.com/reference/kotlin/android/graphics/Bitmap.html">Bitmap</a>. Make one with <a href="-image-holder/-companion/from.html">from</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1369865268%2FClasslikes%2F-163725123" anchor-label="MapIdle" id="1369865268%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-map-idle/index.html"><span>Map</span><wbr><span><span>Idle</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1369865268%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-map-idle/index.html">MapIdle</a></div><div class="brief "><p class="paragraph">The map has finished moving and drawing, reported to <a href="-neo-map-controller/subscribe-map-idle.html">NeoMapController.subscribeMapIdle</a>. It has no values.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1605472367%2FClasslikes%2F-163725123" anchor-label="MapIdleCallback" id="1605472367%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-map-idle-callback/index.html"><span>Map</span><wbr><span>Idle</span><wbr><span><span>Callback</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1605472367%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-map-idle-callback/index.html">MapIdleCallback</a></div><div class="brief "><p class="paragraph">Called when the map has finished moving and drawing; see <a href="-neo-map-controller/subscribe-map-idle.html">NeoMapController.subscribeMapIdle</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-997410996%2FClasslikes%2F-163725123" anchor-label="MapInitOptions" id="-997410996%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-map-init-options/index.html"><span>Map</span><wbr><span>Init</span><wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-997410996%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-map-init-options/index.html">MapInitOptions</a>&nbsp;<span><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-overloads/index.html"><span class="token annotation builtin">JvmOverloads</span></a>&nbsp;</span><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>context<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/content/Context.html">Context</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>cameraOptions<span class="token operator">: </span><a href="-camera-options/index.html">CameraOptions</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>style<span class="token operator">: </span><a href="-basemap-style/index.html">BasemapStyle</a><span class="token operator"> = </span>BasemapStyle.LIGHT<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>textureView<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator"> = </span><span class="token boolean">false</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">How a <a href="-neo-map-view/index.html">NeoMapView</a> created in code starts.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1445814748%2FClasslikes%2F-163725123" anchor-label="MapLoadingError" id="1445814748%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-map-loading-error/index.html"><span>Map</span><wbr><span>Loading</span><wbr><span><span>Error</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1445814748%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-map-loading-error/index.html">MapLoadingError</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>type<span class="token operator">: </span><a href="-map-loading-error-type/index.html">MapLoadingErrorType</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>message<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>cause<span class="token operator">: </span><a href="../../neomaps-core/com.neomaps.sdk/-neo-maps-exception/index.html">NeoMapsException</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">A failure reported to <a href="-neo-map-controller/subscribe-map-loading-error.html">NeoMapController.subscribeMapLoadingError</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="40652311%2FClasslikes%2F-163725123" anchor-label="MapLoadingErrorCallback" id="40652311%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-map-loading-error-callback/index.html"><span>Map</span><wbr><span>Loading</span><wbr><span>Error</span><wbr><span><span>Callback</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="40652311%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-map-loading-error-callback/index.html">MapLoadingErrorCallback</a></div><div class="brief "><p class="paragraph">Called when part of the map fails to load; see <a href="-neo-map-controller/subscribe-map-loading-error.html">NeoMapController.subscribeMapLoadingError</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1347562050%2FClasslikes%2F-163725123" anchor-label="MapLoadingErrorType" id="1347562050%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-map-loading-error-type/index.html"><span>Map</span><wbr><span>Loading</span><wbr><span>Error</span><wbr><span><span>Type</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1347562050%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-map-loading-error-type/index.html">MapLoadingErrorType</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-map-loading-error-type/index.html">MapLoadingErrorType</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">What failed to load. The SDK reports only <a href="-map-loading-error-type/-s-t-y-l-e/index.html">STYLE</a>, <a href="-map-loading-error-type/-s-o-u-r-c-e/index.html">SOURCE</a> and <a href="-map-loading-error-type/-t-i-l-e/index.html">TILE</a>; the others are kept from Mapbox.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1250551586%2FClasslikes%2F-163725123" anchor-label="NeoMapController" id="-1250551586%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-neo-map-controller/index.html"><span>Neo</span><wbr><span>Map</span><wbr><span><span>Controller</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1250551586%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-neo-map-controller/index.html">NeoMapController</a></div><div class="brief "><p class="paragraph">Controls a map: camera, basemap, events and the plugins below. Get it from <a href="-neo-map-view/on-map-ready.html">NeoMapView.onMapReady</a> or, in Compose, <code class="lang-kotlin">MapEffect</code>. Use it on the main thread only.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-818014027%2FClasslikes%2F-163725123" anchor-label="NeoMapView" id="-818014027%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-neo-map-view/index.html"><span>Neo</span><wbr><span>Map</span><wbr><span><span>View</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-818014027%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-neo-map-view/index.html">NeoMapView</a> : <a href="https://developer.android.com/reference/kotlin/android/widget/FrameLayout.html">FrameLayout</a></div><div class="brief "><p class="paragraph">A map view, for layouts and code. In Compose, use <code class="lang-kotlin">NeoMap</code> instead.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="15536211%2FClasslikes%2F-163725123" anchor-label="OnMapReadyCallback" id="15536211%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-on-map-ready-callback/index.html"><span>On</span><wbr><span>Map</span><wbr><span>Ready</span><wbr><span><span>Callback</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="15536211%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-on-map-ready-callback/index.html">OnMapReadyCallback</a></div><div class="brief "><p class="paragraph">Called once the map is ready; see <a href="-neo-map-view/on-map-ready.html">NeoMapView.onMapReady</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="692649402%2FClasslikes%2F-163725123" anchor-label="ScreenCoordinate" id="692649402%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-screen-coordinate/index.html"><span>Screen</span><wbr><span><span>Coordinate</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="692649402%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-screen-coordinate/index.html">ScreenCoordinate</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>x<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>y<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">A point on the map view, in pixels from its top left corner.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-743870676%2FClasslikes%2F-163725123" anchor-label="Visibility" id="-743870676%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-visibility/index.html"><span><span>Visibility</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-743870676%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-visibility/index.html">Visibility</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-visibility/index.html">Visibility</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Whether something drawn on the map is shown.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="-1834689329%2FFunctions%2F-163725123" anchor-label="cameraOptions" id="-1834689329%2FFunctions%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="camera-options.html"><span>camera</span><wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1834689329%2FFunctions%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">inline </span><span class="token keyword">fun </span><a href="camera-options.html"><span class="token function">cameraOptions</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">block<span class="token operator">: </span><a href="-camera-options/-builder/index.html">CameraOptions.Builder</a><span class="token punctuation">.</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-camera-options/index.html">CameraOptions</a></div><div class="brief "><p class="paragraph">Builds <a href="-camera-options/index.html">CameraOptions</a> with Kotlin's builder syntax: <code class="lang-kotlin">cameraOptions { zoom(14.0) }</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

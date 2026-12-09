@@ -1,0 +1,385 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>NeoMapsRouteLineView</title>
+<link href="../../../images/logo-icon.svg" rel="icon" type="image/svg"><script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../../ui-kit/ui-kit.min.js" defer></script></head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+<a class="library-name--link" href="../../../index.html" tabindex="1">
+                    NeoMaps SDK
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">0.3.0
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true" data-filter=":neomaps-ui-maps/main">androidJvm</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":neomaps-ui-maps/main" data-filter=":neomaps-ui-maps/main">
+                                <span class="checkbox--icon"></span>
+                                androidJvm
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config="{&quot;defaultSize&quot;: 280, &quot;minSize&quot;: 200, &quot;maxSize&quot;: 400}">
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    NeoMaps SDK
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="classlike" id="content" pageids="neomaps-ui-maps::com.neomaps.sdk.ui.maps.route.line/NeoMapsRouteLineView///PointingToDeclaration//-866331159">
+  <div class="breadcrumbs"><a href="../../index.html">neomaps-ui-maps</a><span class="delimiter">/</span><a href="../index.html">com.neomaps.sdk.ui.maps.route.line</a><span class="delimiter">/</span><span class="current">NeoMapsRouteLineView</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Neo</span><wbr><span>Maps</span><wbr><span>Route</span><wbr><span>Line</span><wbr><span><span>View</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/UiThread.html"><span class="token annotation builtin">UiThread</span></a></div></div><span class="token keyword">class </span><a href="index.html">NeoMapsRouteLineView</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">options<span class="token operator">: </span><a href="../-neo-maps-route-line-view-options/index.html">NeoMapsRouteLineViewOptions</a></span></span><span class="token punctuation">)</span></div><p class="paragraph">Draws what <a href="../-neo-maps-route-line-api/index.html">NeoMapsRouteLineApi</a> prepares: the primary route over its alternatives, each with a casing and its traffic in <a href="../-route-line-color-resources/index.html">RouteLineColorResources</a>' congestion colours, and icons at the primary route's start and end.</p><div class="sample-container"><pre><code class="block lang-kotlin" theme="idea">routeLineApi.setNavigationRoutes(routes) { value -&gt; routeLineView.renderRouteDrawData(map, value) }</code></pre><span class="copy-tooltip"><div class="copy-popup-wrapper popup-to-left"><span class="copy-popup-icon"></span><span>Content copied to clipboard</span></div><span class="copy-icon"></span></span></div><p class="paragraph">The layers are added the first time a call needs them, or with <a href="initialize-layers.html">initializeLayers</a>. By default they go just above the basemap, like Mapbox's "middle" slot, so the location puck and annotations stay above the line whenever they're added. <a href="../-neo-maps-route-line-view-options/route-line-below-layer-id.html">NeoMapsRouteLineViewOptions.routeLineBelowLayerId</a> places them elsewhere. Nothing reorders them afterwards. The line stays through basemap changes.</p><p class="paragraph">One view can draw on several maps. Several views on one map share the same layers. Use it on the main thread only. Calls on a destroyed map do nothing.</p><h4 class="tableheader">Parameters</h4><div class="table"><div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span><span>options</span></span></u></div></span></div><div><div class="title"><p class="paragraph">how to draw the line.</p></div></div></div></div></div></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="CONSTRUCTOR">
+        <h2 class="tableheader">Constructors</h2>
+        <div class="table"><a data-name="1681528948%2FConstructors%2F-866331159" anchor-label="NeoMapsRouteLineView" id="1681528948%2FConstructors%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-togglable="CONSTRUCTOR" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-neo-maps-route-line-view.html"><span>Neo</span><wbr><span>Maps</span><wbr><span>Route</span><wbr><span>Line</span><wbr><span><span>View</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1681528948%2FConstructors%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">options<span class="token operator">: </span><a href="../-neo-maps-route-line-view-options/index.html">NeoMapsRouteLineViewOptions</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="469486944%2FFunctions%2F-866331159" anchor-label="cancel" id="469486944%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="cancel.html"><span><span>cancel</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="469486944%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="cancel.html"><span class="token function">cancel</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Kept for code written for Mapbox, whose view works in the background. This one doesn't, so it does nothing.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1312714123%2FFunctions%2F-866331159" anchor-label="getAlternativeRoutesVisibility" id="-1312714123%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-alternative-routes-visibility.html"><span>get</span><wbr><span>Alternative</span><wbr><span>Routes</span><wbr><span><span>Visibility</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1312714123%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="get-alternative-routes-visibility.html"><span class="token function">getAlternativeRoutesVisibility</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">map<span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-neo-map-controller/index.html">NeoMapController</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-visibility/index.html">Visibility</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Whether the alternative routes are shown on <a href="get-alternative-routes-visibility.html">map</a>. Null if the route line's layers aren't on it.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1736662305%2FFunctions%2F-866331159" anchor-label="getPrimaryRouteVisibility" id="-1736662305%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-primary-route-visibility.html"><span>get</span><wbr><span>Primary</span><wbr><span>Route</span><wbr><span><span>Visibility</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1736662305%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="get-primary-route-visibility.html"><span class="token function">getPrimaryRouteVisibility</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">map<span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-neo-map-controller/index.html">NeoMapController</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-visibility/index.html">Visibility</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Whether the primary route is shown on <a href="get-primary-route-visibility.html">map</a>. Null if the route line's layers aren't on it.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="388413625%2FFunctions%2F-866331159" anchor-label="hideAlternativeRoutes" id="388413625%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="hide-alternative-routes.html"><span>hide</span><wbr><span>Alternative</span><wbr><span><span>Routes</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="388413625%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="hide-alternative-routes.html"><span class="token function">hideAlternativeRoutes</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">map<span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-neo-map-controller/index.html">NeoMapController</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Hides the alternative routes.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-735103175%2FFunctions%2F-866331159" anchor-label="hideCasing" id="-735103175%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="hide-casing.html"><span>hide</span><wbr><span><span>Casing</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-735103175%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="hide-casing.html"><span class="token function">hideCasing</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">map<span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-neo-map-controller/index.html">NeoMapController</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Hides the casings of the primary and alternative routes.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-296809786%2FFunctions%2F-866331159" anchor-label="hideOriginAndDestinationPoints" id="-296809786%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="hide-origin-and-destination-points.html"><span>hide</span><wbr><span>Origin</span><wbr><span>And</span><wbr><span>Destination</span><wbr><span><span>Points</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-296809786%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="hide-origin-and-destination-points.html"><span class="token function">hideOriginAndDestinationPoints</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">map<span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-neo-map-controller/index.html">NeoMapController</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Hides the icons at the primary route's start and end.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="846878655%2FFunctions%2F-866331159" anchor-label="hidePrimaryRoute" id="846878655%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="hide-primary-route.html"><span>hide</span><wbr><span>Primary</span><wbr><span><span>Route</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="846878655%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="hide-primary-route.html"><span class="token function">hidePrimaryRoute</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">map<span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-neo-map-controller/index.html">NeoMapController</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Hides the primary route's line and casing.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="718551862%2FFunctions%2F-866331159" anchor-label="initializeLayers" id="718551862%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="initialize-layers.html"><span>initialize</span><wbr><span><span>Layers</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="718551862%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="initialize-layers.html"><span class="token function">initializeLayers</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">map<span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-neo-map-controller/index.html">NeoMapController</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Adds the route line's layers to <a href="initialize-layers.html">map</a> now, empty. Other calls add them when needed; use this to place the app's own layers next to the line, with <a href="../-route-layer-constants/index.html">RouteLayerConstants</a>, before drawing a route.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1511313043%2FFunctions%2F-866331159" anchor-label="renderClearRouteLineValue" id="1511313043%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="render-clear-route-line-value.html"><span>render</span><wbr><span>Clear</span><wbr><span>Route</span><wbr><span>Line</span><wbr><span><span>Value</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1511313043%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="render-clear-route-line-value.html"><span class="token function">renderClearRouteLineValue</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">map<span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-neo-map-controller/index.html">NeoMapController</a><span class="token punctuation">, </span></span><span class="parameter ">clearRouteLineValue<span class="token operator">: </span><a href="../-route-line-clear-value/index.html">RouteLineClearValue</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Removes the routes from <a href="render-clear-route-line-value.html">map</a>. The layers stay, empty.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1472840142%2FFunctions%2F-866331159" anchor-label="renderRouteDrawData" id="-1472840142%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="render-route-draw-data.html"><span>render</span><wbr><span>Route</span><wbr><span>Draw</span><wbr><span><span>Data</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1472840142%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="render-route-draw-data.html"><span class="token function">renderRouteDrawData</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">map<span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-neo-map-controller/index.html">NeoMapController</a><span class="token punctuation">, </span></span><span class="parameter ">routeDrawData<span class="token operator">: </span><a href="../-route-set-value/index.html">RouteSetValue</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Draws <a href="render-route-draw-data.html">routeDrawData</a> on <a href="render-route-draw-data.html">map</a>, replacing the routes drawn before.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1223719262%2FFunctions%2F-866331159" anchor-label="renderRouteLineUpdate" id="1223719262%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="render-route-line-update.html"><span>render</span><wbr><span>Route</span><wbr><span>Line</span><wbr><span><span>Update</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1223719262%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="render-route-line-update.html"><span class="token function">renderRouteLineUpdate</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">map<span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-neo-map-controller/index.html">NeoMapController</a><span class="token punctuation">, </span></span><span class="parameter ">update<span class="token operator">: </span><a href="../-route-line-update-value/index.html">RouteLineUpdateValue</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Moves the primary route's vanishing point on <a href="render-route-line-update.html">map</a>, from <a href="../-neo-maps-route-line-api/update-with-route-progress.html">NeoMapsRouteLineApi.updateWithRouteProgress</a>, <a href="../-neo-maps-route-line-api/update-traveled-route-line.html">NeoMapsRouteLineApi.updateTraveledRouteLine</a> or <a href="../-neo-maps-route-line-api/set-vanishing-offset.html">NeoMapsRouteLineApi.setVanishingOffset</a>. The line behind it takes the travelled colours, transparent by default.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1117928244%2FFunctions%2F-866331159" anchor-label="showAlternativeRoutes" id="1117928244%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="show-alternative-routes.html"><span>show</span><wbr><span>Alternative</span><wbr><span><span>Routes</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1117928244%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="show-alternative-routes.html"><span class="token function">showAlternativeRoutes</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">map<span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-neo-map-controller/index.html">NeoMapController</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Shows the alternative routes.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1133743202%2FFunctions%2F-866331159" anchor-label="showCasing" id="-1133743202%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="show-casing.html"><span>show</span><wbr><span><span>Casing</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1133743202%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="show-casing.html"><span class="token function">showCasing</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">map<span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-neo-map-controller/index.html">NeoMapController</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Shows the casings of the primary and alternative routes.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="669983403%2FFunctions%2F-866331159" anchor-label="showOriginAndDestinationPoints" id="669983403%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="show-origin-and-destination-points.html"><span>show</span><wbr><span>Origin</span><wbr><span>And</span><wbr><span>Destination</span><wbr><span><span>Points</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="669983403%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="show-origin-and-destination-points.html"><span class="token function">showOriginAndDestinationPoints</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">map<span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-neo-map-controller/index.html">NeoMapController</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Shows the icons at the primary route's start and end.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="229635172%2FFunctions%2F-866331159" anchor-label="showPrimaryRoute" id="229635172%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="show-primary-route.html"><span>show</span><wbr><span>Primary</span><wbr><span><span>Route</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="229635172%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="show-primary-route.html"><span class="token function">showPrimaryRoute</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">map<span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-neo-map-controller/index.html">NeoMapController</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Shows the primary route's line and casing.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-719792057%2FFunctions%2F-866331159" anchor-label="updateDynamicOptions" id="-719792057%2FFunctions%2F-866331159" data-filterable-set=":neomaps-ui-maps/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-ui-maps/main" data-filterable-set=":neomaps-ui-maps/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="update-dynamic-options.html"><span>update</span><wbr><span>Dynamic</span><wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-719792057%2FFunctions%2F-866331159"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-ui-maps/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="update-dynamic-options.html"><span class="token function">updateDynamicOptions</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">map<span class="token operator">: </span><a href="../../../neomaps-map/com.neomaps.sdk.map/-neo-map-controller/index.html">NeoMapController</a><span class="token punctuation">, </span></span><span class="parameter ">dynamicOptionsBlock<span class="token operator">: </span><a href="../-neo-maps-route-line-view-dynamic-options-builder-block/index.html">NeoMapsRouteLineViewDynamicOptionsBuilderBlock</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Updates the options that can change at runtime, such as the colours after a basemap change or the widths, and applies them to <a href="update-dynamic-options.html">map</a> straight away.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

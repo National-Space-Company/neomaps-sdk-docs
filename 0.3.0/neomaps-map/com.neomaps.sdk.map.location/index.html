@@ -1,0 +1,294 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>com.neomaps.sdk.map.location</title>
+<link href="../../images/logo-icon.svg" rel="icon" type="image/svg"><script>var pathToRoot = "../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../styles/style.css" rel="Stylesheet">
+<link href="../../styles/main.css" rel="Stylesheet">
+<link href="../../styles/prism.css" rel="Stylesheet">
+<link href="../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../ui-kit/ui-kit.min.js" defer></script></head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+<a class="library-name--link" href="../../index.html" tabindex="1">
+                    NeoMaps SDK
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">0.3.0
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true" data-filter=":neomaps-map/main">androidJvm</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":neomaps-map/main" data-filter=":neomaps-map/main">
+                                <span class="checkbox--icon"></span>
+                                androidJvm
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config="{&quot;defaultSize&quot;: 280, &quot;minSize&quot;: 200, &quot;maxSize&quot;: 400}">
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    NeoMaps SDK
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="package" id="content" pageids="neomaps-map::com.neomaps.sdk.map.location////PointingToDeclaration//-163725123">
+  <div class="breadcrumbs"><a href="../index.html">neomaps-map</a><span class="delimiter">/</span><span class="current">com.neomaps.sdk.map.location</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span><span>Package-level</span></span> <span><span>declarations</span></span></h1>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="TYPE">Types</button><button class="section-tab" data-togglable="FUNCTION,EXTENSION_FUNCTION">Functions</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="TYPE">
+        <h2 class="tableheader">Types</h2>
+        <div class="table"><a data-name="353183538%2FClasslikes%2F-163725123" anchor-label="DefaultLocationProvider" id="353183538%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-default-location-provider/index.html"><span>Default</span><wbr><span>Location</span><wbr><span><span>Provider</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="353183538%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-default-location-provider/index.html">DefaultLocationProvider</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">context<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/content/Context.html">Context</a></span></span><span class="token punctuation">)</span> : <a href="-location-provider/index.html">LocationProvider</a></div><div class="brief "><p class="paragraph">The device's location, from GPS and the network. The map uses one unless another provider is set.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="617693374%2FClasslikes%2F-163725123" anchor-label="LocationComponentPlugin" id="617693374%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-location-component-plugin/index.html"><span>Location</span><wbr><span>Component</span><wbr><span><span>Plugin</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="617693374%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-location-component-plugin/index.html">LocationComponentPlugin</a></div><div class="brief "><p class="paragraph">The user's location on the map, as <code class="lang-kotlin">map.location</code>. The puck's locations come from a <a href="-location-provider/index.html">LocationProvider</a>: the device's, from a <a href="-default-location-provider/index.html">DefaultLocationProvider</a>, unless the app sets another with <a href="-location-component-plugin/set-location-provider.html">setLocationProvider</a>. The SDK never asks for the location permission; the app does. The map listens to its provider only while the map is started.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="292338302%2FClasslikes%2F-163725123" anchor-label="LocationConsumer" id="292338302%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-location-consumer/index.html"><span>Location</span><wbr><span><span>Consumer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="292338302%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-location-consumer/index.html">LocationConsumer</a></div><div class="brief "><p class="paragraph">Receives the puck's position, bearing and accuracy from a <a href="-location-provider/index.html">LocationProvider</a>, as in Mapbox. The map is the consumer; a provider calls it on the main thread.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1110910749%2FClasslikes%2F-163725123" anchor-label="LocationProvider" id="-1110910749%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-location-provider/index.html"><span>Location</span><wbr><span><span>Provider</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1110910749%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-location-provider/index.html">LocationProvider</a></div><div class="brief "><p class="paragraph">A source of locations for the puck. The map uses a <a href="-default-location-provider/index.html">DefaultLocationProvider</a> unless another is set with <a href="-location-component-plugin/set-location-provider.html">LocationComponentPlugin.setLocationProvider</a>, such as one that replays a recorded drive or shows a trip's locations snapped to the route.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1970288985%2FClasslikes%2F-163725123" anchor-label="LocationPuck" id="-1970288985%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-location-puck/index.html"><span>Location</span><wbr><span><span>Puck</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1970288985%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">sealed </span><span class="token keyword">class </span><a href="-location-puck/index.html">LocationPuck</a> : <a href="https://developer.android.com/reference/kotlin/android/os/Parcelable.html">Parcelable</a></div><div class="brief "><p class="paragraph">What the location puck looks like, set as <code class="lang-kotlin">map.location.locationPuck</code>. The only kind is <a href="-location-puck2-d/index.html">LocationPuck2D</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1501242603%2FClasslikes%2F-163725123" anchor-label="LocationPuck2D" id="-1501242603%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-location-puck2-d/index.html"><span>Location</span><wbr><span><span>Puck2D</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1501242603%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="-location-puck2-d/index.html">LocationPuck2D</a>&nbsp;<span><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-overloads/index.html"><span class="token annotation builtin">JvmOverloads</span></a>&nbsp;</span><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>topImage<span class="token operator">: </span><a href="../com.neomaps.sdk.map/-image-holder/index.html">ImageHolder</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>bearingImage<span class="token operator">: </span><a href="../com.neomaps.sdk.map/-image-holder/index.html">ImageHolder</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>shadowImage<span class="token operator">: </span><a href="../com.neomaps.sdk.map/-image-holder/index.html">ImageHolder</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>scaleExpression<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>opacity<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a><span class="token operator"> = </span><span class="token constant">1.0f</span></span></span><span class="token punctuation">)</span> : <a href="-location-puck/index.html">LocationPuck</a></div><div class="brief "><p class="paragraph">A puck drawn from up to three images, centred on the location: <a href="-location-puck2-d/shadow-image.html">shadowImage</a> at the bottom, <a href="-location-puck2-d/bearing-image.html">bearingImage</a> above it, and <a href="-location-puck2-d/top-image.html">topImage</a> on top. All three lie flat on the map, so they look squashed when it's tilted, and turn with the puck's bearing, so draw them pointing north. An image left null isn't drawn. <a href="-location-puck2-d/scale-expression.html">scaleExpression</a> and <a href="-location-puck2-d/opacity.html">opacity</a> size and fade all three. To change a puck in use, set a new one, for example with <a href="../../neomaps-map/com.neomaps.sdk.map.location/-location-puck2-d/copy.html">copy</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="881590140%2FClasslikes%2F-163725123" anchor-label="OnIndicatorAccuracyRadiusChangedListener" id="881590140%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-on-indicator-accuracy-radius-changed-listener/index.html"><span>On</span><wbr><span>Indicator</span><wbr><span>Accuracy</span><wbr><span>Radius</span><wbr><span>Changed</span><wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="881590140%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-on-indicator-accuracy-radius-changed-listener/index.html">OnIndicatorAccuracyRadiusChangedListener</a></div><div class="brief "><p class="paragraph">Gets each new radius of the puck's accuracy ring, while it shows.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-142154065%2FClasslikes%2F-163725123" anchor-label="OnIndicatorBearingChangedListener" id="-142154065%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-on-indicator-bearing-changed-listener/index.html"><span>On</span><wbr><span>Indicator</span><wbr><span>Bearing</span><wbr><span>Changed</span><wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-142154065%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-on-indicator-bearing-changed-listener/index.html">OnIndicatorBearingChangedListener</a></div><div class="brief "><p class="paragraph">Gets each new bearing of the location puck.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="334284218%2FClasslikes%2F-163725123" anchor-label="OnIndicatorPositionChangedListener" id="334284218%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-on-indicator-position-changed-listener/index.html"><span>On</span><wbr><span>Indicator</span><wbr><span>Position</span><wbr><span>Changed</span><wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="334284218%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-on-indicator-position-changed-listener/index.html">OnIndicatorPositionChangedListener</a></div><div class="brief "><p class="paragraph">Gets each new position of the location puck, from whichever location provider the map uses.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1864455208%2FClasslikes%2F-163725123" anchor-label="PuckBearing" id="-1864455208%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-puck-bearing/index.html"><span>Puck</span><wbr><span><span>Bearing</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1864455208%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-puck-bearing/index.html">PuckBearing</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-puck-bearing/index.html">PuckBearing</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Where the puck's bearing comes from.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="1480361349%2FFunctions%2F-163725123" anchor-label="createDefault2DPuck" id="1480361349%2FFunctions%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="create-default2-d-puck.html"><span>create</span><wbr><span><span>Default2DPuck</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1480361349%2FFunctions%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-overloads/index.html"><span class="token annotation builtin">JvmOverloads</span></a></div></div><span class="token keyword">fun </span><a href="create-default2-d-puck.html"><span class="token function">createDefault2DPuck</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">withBearing<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator"> = </span><span class="token boolean">false</span></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-location-puck2-d/index.html">LocationPuck2D</a></div><div class="brief "><p class="paragraph">The SDK's puck: a blue dot in a white ring over a soft shadow, with a small arrow that shows the bearing if <a href="create-default2-d-puck.html">withBearing</a> is true. The map uses <code class="lang-kotlin">createDefault2DPuck(withBearing = true)</code> until the app sets another puck.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
