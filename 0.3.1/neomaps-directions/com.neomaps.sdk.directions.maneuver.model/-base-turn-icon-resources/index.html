@@ -1,0 +1,876 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>BaseTurnIconResources</title>
+<link href="../../../images/logo-icon.svg" rel="icon" type="image/svg"><script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../../ui-kit/ui-kit.min.js" defer></script></head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+<a class="library-name--link" href="../../../index.html" tabindex="1">
+                    NeoMaps SDK
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">0.3.1
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true" data-filter=":neomaps-directions/main">androidJvm</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":neomaps-directions/main" data-filter=":neomaps-directions/main">
+                                <span class="checkbox--icon"></span>
+                                androidJvm
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config="{&quot;defaultSize&quot;: 280, &quot;minSize&quot;: 200, &quot;maxSize&quot;: 400}">
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    NeoMaps SDK
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="classlike" id="content" pageids="neomaps-directions::com.neomaps.sdk.directions.maneuver.model/BaseTurnIconResources///PointingToDeclaration//1125849591">
+  <div class="breadcrumbs"><a href="../../index.html">neomaps-directions</a><span class="delimiter">/</span><a href="../index.html">com.neomaps.sdk.directions.maneuver.model</a><span class="delimiter">/</span><span class="current">BaseTurnIconResources</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Base</span><wbr><span>Turn</span><wbr><span>Icon</span><wbr><span><span>Resources</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><span class="token keyword">interface </span><a href="index.html">BaseTurnIconResources</a></div><p class="paragraph">The turn icons, by manoeuvre, as Mapbox's <code class="lang-kotlin">BaseTurnIconResources</code>: what <code class="lang-kotlin">neomaps-tripdata</code>'s <code class="lang-kotlin">TurnIconResources</code> gives. The SDK's own are vector icons coloured from the theme they're drawn with (<code class="lang-kotlin">maneuverTurnIconColor</code> and <code class="lang-kotlin">maneuverTurnIconShadowColor</code>).</p><p class="paragraph">Mapbox's also has icons for <code class="lang-kotlin">continue</code>, <code class="lang-kotlin">new name</code>, <code class="lang-kotlin">notification</code>, rotaries, a ramp and invalid manoeuvres, which its own icon choice never uses; here those manoeuvres take the turn icon for their direction.</p></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="PROPERTY">
+        <h2 class="tableheader">Properties</h2>
+        <div class="table"><a data-name="1669539198%2FProperties%2F1125849591" anchor-label="turnIconArrive" id="1669539198%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-arrive.html"><span>turn</span><wbr><span>Icon</span><wbr><span><span>Arrive</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1669539198%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-arrive.html">turnIconArrive</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for arriving, with no side given.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1385139529%2FProperties%2F1125849591" anchor-label="turnIconArriveLeft" id="-1385139529%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-arrive-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Arrive</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1385139529%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-arrive-left.html">turnIconArriveLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for arriving with the destination on the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1243755552%2FProperties%2F1125849591" anchor-label="turnIconArriveRight" id="1243755552%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-arrive-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Arrive</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1243755552%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-arrive-right.html">turnIconArriveRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for arriving with the destination on the right.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-717875548%2FProperties%2F1125849591" anchor-label="turnIconArriveStraight" id="-717875548%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-arrive-straight.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Arrive</span><wbr><span><span>Straight</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-717875548%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-arrive-straight.html">turnIconArriveStraight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for arriving with the destination straight ahead.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-154640639%2FProperties%2F1125849591" anchor-label="turnIconDepart" id="-154640639%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-depart.html"><span>turn</span><wbr><span>Icon</span><wbr><span><span>Depart</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-154640639%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-depart.html">turnIconDepart</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for starting, with no direction given.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1084699322%2FProperties%2F1125849591" anchor-label="turnIconDepartLeft" id="1084699322%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-depart-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Depart</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1084699322%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-depart-left.html">turnIconDepartLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for starting to the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="499348605%2FProperties%2F1125849591" anchor-label="turnIconDepartRight" id="499348605%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-depart-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Depart</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="499348605%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-depart-right.html">turnIconDepartRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for starting to the right.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1865882919%2FProperties%2F1125849591" anchor-label="turnIconDepartStraight" id="1865882919%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-depart-straight.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Depart</span><wbr><span><span>Straight</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1865882919%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-depart-straight.html">turnIconDepartStraight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for starting straight on.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-696543485%2FProperties%2F1125849591" anchor-label="turnIconEndRoadLeft" id="-696543485%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-end-road-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>End</span><wbr><span>Road</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-696543485%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-end-road-left.html">turnIconEndRoadLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for turning left where the road ends, and where the end of the road has no direction.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1115396436%2FProperties%2F1125849591" anchor-label="turnIconEndRoadRight" id="1115396436%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-end-road-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>End</span><wbr><span>Road</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1115396436%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-end-road-right.html">turnIconEndRoadRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for turning right where the road ends.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-650589197%2FProperties%2F1125849591" anchor-label="turnIconFork" id="-650589197%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-fork.html"><span>turn</span><wbr><span>Icon</span><wbr><span><span>Fork</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-650589197%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-fork.html">turnIconFork</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a fork with no direction given; flipped where traffic drives on the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1783879340%2FProperties%2F1125849591" anchor-label="turnIconForkLeft" id="1783879340%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-fork-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Fork</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1783879340%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-fork-left.html">turnIconForkLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for keeping left at a fork.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="699092683%2FProperties%2F1125849591" anchor-label="turnIconForkRight" id="699092683%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-fork-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Fork</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="699092683%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-fork-right.html">turnIconForkRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for keeping right at a fork.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1115450473%2FProperties%2F1125849591" anchor-label="turnIconForkSlightLeft" id="1115450473%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-fork-slight-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Fork</span><wbr><span>Slight</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1115450473%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-fork-slight-left.html">turnIconForkSlightLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for keeping slightly left at a fork.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1452634286%2FProperties%2F1125849591" anchor-label="turnIconForkSlightRight" id="1452634286%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-fork-slight-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Fork</span><wbr><span>Slight</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1452634286%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-fork-slight-right.html">turnIconForkSlightRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for keeping slightly right at a fork.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-382961639%2FProperties%2F1125849591" anchor-label="turnIconForkStraight" id="-382961639%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-fork-straight.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Fork</span><wbr><span><span>Straight</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-382961639%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-fork-straight.html">turnIconForkStraight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for keeping straight on at a fork; flipped where traffic drives on the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1577526138%2FProperties%2F1125849591" anchor-label="turnIconMergeLeft" id="-1577526138%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-merge-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Merge</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1577526138%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-merge-left.html">turnIconMergeLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for merging to the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-425262031%2FProperties%2F1125849591" anchor-label="turnIconMergeRight" id="-425262031%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-merge-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Merge</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-425262031%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-merge-right.html">turnIconMergeRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for merging to the right.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-174577981%2FProperties%2F1125849591" anchor-label="turnIconMergeSlightLeft" id="-174577981%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-merge-slight-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Merge</span><wbr><span>Slight</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-174577981%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-merge-slight-left.html">turnIconMergeSlightLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for merging slightly to the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="116457876%2FProperties%2F1125849591" anchor-label="turnIconMergeSlightRight" id="116457876%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-merge-slight-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Merge</span><wbr><span>Slight</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="116457876%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-merge-slight-right.html">turnIconMergeSlightRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for merging slightly to the right.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="415695091%2FProperties%2F1125849591" anchor-label="turnIconMergeStraight" id="415695091%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-merge-straight.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Merge</span><wbr><span><span>Straight</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="415695091%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-merge-straight.html">turnIconMergeStraight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for merging straight on, and merging with no direction given.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="663235332%2FProperties%2F1125849591" anchor-label="turnIconOffRamp" id="663235332%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-off-ramp.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Off</span><wbr><span><span>Ramp</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="663235332%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-off-ramp.html">turnIconOffRamp</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a ramp off with no direction given; flipped where traffic drives on the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="885736765%2FProperties%2F1125849591" anchor-label="turnIconOffRampLeft" id="885736765%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-off-ramp-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Off</span><wbr><span>Ramp</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="885736765%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-off-ramp-left.html">turnIconOffRampLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a ramp off to the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1373523366%2FProperties%2F1125849591" anchor-label="turnIconOffRampRight" id="-1373523366%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-off-ramp-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Off</span><wbr><span>Ramp</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1373523366%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-off-ramp-right.html">turnIconOffRampRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a ramp off to the right.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-74388934%2FProperties%2F1125849591" anchor-label="turnIconOffRampSlightLeft" id="-74388934%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-off-ramp-slight-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Off</span><wbr><span>Ramp</span><wbr><span>Slight</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-74388934%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-off-ramp-slight-left.html">turnIconOffRampSlightLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a ramp off slightly to the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1072648963%2FProperties%2F1125849591" anchor-label="turnIconOffRampSlightRight" id="-1072648963%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-off-ramp-slight-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Off</span><wbr><span>Ramp</span><wbr><span>Slight</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1072648963%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-off-ramp-slight-right.html">turnIconOffRampSlightRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a ramp off slightly to the right.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-444359932%2FProperties%2F1125849591" anchor-label="turnIconOnRamp" id="-444359932%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-on-ramp.html"><span>turn</span><wbr><span>Icon</span><wbr><span>On</span><wbr><span><span>Ramp</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-444359932%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-on-ramp.html">turnIconOnRamp</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a ramp on with no direction given.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1483819715%2FProperties%2F1125849591" anchor-label="turnIconOnRampLeft" id="-1483819715%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-on-ramp-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>On</span><wbr><span>Ramp</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1483819715%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-on-ramp-left.html">turnIconOnRampLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a ramp on to the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1815330214%2FProperties%2F1125849591" anchor-label="turnIconOnRampRight" id="-1815330214%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-on-ramp-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>On</span><wbr><span>Ramp</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1815330214%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-on-ramp-right.html">turnIconOnRampRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a ramp on to the right.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2072809851%2FProperties%2F1125849591" anchor-label="turnIconOnRampSharpLeft" id="-2072809851%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-on-ramp-sharp-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>On</span><wbr><span>Ramp</span><wbr><span>Sharp</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2072809851%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-on-ramp-sharp-left.html">turnIconOnRampSharpLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a ramp on sharply to the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1400812050%2FProperties%2F1125849591" anchor-label="turnIconOnRampSharpRight" id="1400812050%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-on-ramp-sharp-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>On</span><wbr><span>Ramp</span><wbr><span>Sharp</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1400812050%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-on-ramp-sharp-right.html">turnIconOnRampSharpRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a ramp on sharply to the right.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-905946566%2FProperties%2F1125849591" anchor-label="turnIconOnRampSlightLeft" id="-905946566%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-on-ramp-slight-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>On</span><wbr><span>Ramp</span><wbr><span>Slight</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-905946566%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-on-ramp-slight-left.html">turnIconOnRampSlightLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a ramp on slightly to the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1081131779%2FProperties%2F1125849591" anchor-label="turnIconOnRampSlightRight" id="-1081131779%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-on-ramp-slight-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>On</span><wbr><span>Ramp</span><wbr><span>Slight</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1081131779%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-on-ramp-slight-right.html">turnIconOnRampSlightRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a ramp on slightly to the right.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="969123370%2FProperties%2F1125849591" anchor-label="turnIconOnRampStraight" id="969123370%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-on-ramp-straight.html"><span>turn</span><wbr><span>Icon</span><wbr><span>On</span><wbr><span>Ramp</span><wbr><span><span>Straight</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="969123370%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-on-ramp-straight.html">turnIconOnRampStraight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a ramp on straight ahead.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1029342570%2FProperties%2F1125849591" anchor-label="turnIconRoundabout" id="-1029342570%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-roundabout.html"><span>turn</span><wbr><span>Icon</span><wbr><span><span>Roundabout</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1029342570%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-roundabout.html">turnIconRoundabout</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a roundabout with no exit direction given; flipped where traffic drives on the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1521646543%2FProperties%2F1125849591" anchor-label="turnIconRoundaboutLeft" id="1521646543%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-roundabout-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Roundabout</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1521646543%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-roundabout-left.html">turnIconRoundaboutLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for leaving a roundabout to the left; flipped where traffic drives on the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1159810568%2FProperties%2F1125849591" anchor-label="turnIconRoundaboutRight" id="1159810568%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-roundabout-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Roundabout</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1159810568%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-roundabout-right.html">turnIconRoundaboutRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for leaving a roundabout to the right; flipped where traffic drives on the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="668922675%2FProperties%2F1125849591" anchor-label="turnIconRoundaboutSharpLeft" id="668922675%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-roundabout-sharp-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Roundabout</span><wbr><span>Sharp</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="668922675%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-roundabout-sharp-left.html">turnIconRoundaboutSharpLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for leaving a roundabout sharply to the left; flipped where traffic drives on the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="495174436%2FProperties%2F1125849591" anchor-label="turnIconRoundaboutSharpRight" id="495174436%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-roundabout-sharp-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Roundabout</span><wbr><span>Sharp</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="495174436%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-roundabout-sharp-right.html">turnIconRoundaboutSharpRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for leaving a roundabout sharply to the right; flipped where traffic drives on the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1811584180%2FProperties%2F1125849591" anchor-label="turnIconRoundaboutSlightLeft" id="-1811584180%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-roundabout-slight-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Roundabout</span><wbr><span>Slight</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1811584180%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-roundabout-slight-left.html">turnIconRoundaboutSlightLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for leaving a roundabout slightly to the left; flipped where traffic drives on the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="908873259%2FProperties%2F1125849591" anchor-label="turnIconRoundaboutSlightRight" id="908873259%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-roundabout-slight-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Roundabout</span><wbr><span>Slight</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="908873259%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-roundabout-slight-right.html">turnIconRoundaboutSlightRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for leaving a roundabout slightly to the right; flipped where traffic drives on the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1851927620%2FProperties%2F1125849591" anchor-label="turnIconRoundaboutStraight" id="-1851927620%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-roundabout-straight.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Roundabout</span><wbr><span><span>Straight</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1851927620%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-roundabout-straight.html">turnIconRoundaboutStraight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for leaving a roundabout straight on; flipped where traffic drives on the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2135400657%2FProperties%2F1125849591" anchor-label="turnIconTurnLeft" id="2135400657%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-turn-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Turn</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2135400657%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-turn-left.html">turnIconTurnLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a left turn.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1288648378%2FProperties%2F1125849591" anchor-label="turnIconTurnRight" id="-1288648378%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-turn-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Turn</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1288648378%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-turn-right.html">turnIconTurnRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a right turn.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1088249999%2FProperties%2F1125849591" anchor-label="turnIconTurnSharpLeft" id="-1088249999%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-turn-sharp-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Turn</span><wbr><span>Sharp</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1088249999%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-turn-sharp-left.html">turnIconTurnSharpLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a sharp left turn.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1857396390%2FProperties%2F1125849591" anchor-label="turnIconTurnSharpRight" id="1857396390%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-turn-sharp-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Turn</span><wbr><span>Sharp</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1857396390%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-turn-sharp-right.html">turnIconTurnSharpRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a sharp right turn.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-449362226%2FProperties%2F1125849591" anchor-label="turnIconTurnSlightLeft" id="-449362226%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-turn-slight-left.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Turn</span><wbr><span>Slight</span><wbr><span><span>Left</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-449362226%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-turn-slight-left.html">turnIconTurnSlightLeft</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a slight left turn.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="188080873%2FProperties%2F1125849591" anchor-label="turnIconTurnSlightRight" id="188080873%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-turn-slight-right.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Turn</span><wbr><span>Slight</span><wbr><span><span>Right</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="188080873%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-turn-slight-right.html">turnIconTurnSlightRight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a slight right turn.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1832167358%2FProperties%2F1125849591" anchor-label="turnIconTurnStraight" id="1832167358%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-turn-straight.html"><span>turn</span><wbr><span>Icon</span><wbr><span>Turn</span><wbr><span><span>Straight</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1832167358%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-turn-straight.html">turnIconTurnStraight</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for going straight on, and any manoeuvre with no icon of its own.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-564835885%2FProperties%2F1125849591" anchor-label="turnIconUturn" id="-564835885%2FProperties%2F1125849591" data-filterable-set=":neomaps-directions/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-directions/main" data-filterable-set=":neomaps-directions/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="turn-icon-uturn.html"><span>turn</span><wbr><span>Icon</span><wbr><span><span>Uturn</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-564835885%2FProperties%2F1125849591"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-directions/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@get:</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/DrawableRes.html"><span class="token annotation builtin">DrawableRes</span></a></div></div><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="turn-icon-uturn.html">turnIconUturn</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The icon for a U-turn, to the left; flipped where traffic drives on the left.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

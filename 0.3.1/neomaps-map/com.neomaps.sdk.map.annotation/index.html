@@ -1,0 +1,560 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>com.neomaps.sdk.map.annotation</title>
+<link href="../../images/logo-icon.svg" rel="icon" type="image/svg"><script>var pathToRoot = "../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../styles/style.css" rel="Stylesheet">
+<link href="../../styles/main.css" rel="Stylesheet">
+<link href="../../styles/prism.css" rel="Stylesheet">
+<link href="../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../ui-kit/ui-kit.min.js" defer></script></head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+<a class="library-name--link" href="../../index.html" tabindex="1">
+                    NeoMaps SDK
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">0.3.1
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true" data-filter=":neomaps-map/main">androidJvm</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":neomaps-map/main" data-filter=":neomaps-map/main">
+                                <span class="checkbox--icon"></span>
+                                androidJvm
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config="{&quot;defaultSize&quot;: 280, &quot;minSize&quot;: 200, &quot;maxSize&quot;: 400}">
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    NeoMaps SDK
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="package" id="content" pageids="neomaps-map::com.neomaps.sdk.map.annotation////PointingToDeclaration//-163725123">
+  <div class="breadcrumbs"><a href="../index.html">neomaps-map</a><span class="delimiter">/</span><span class="current">com.neomaps.sdk.map.annotation</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span><span>Package-level</span></span> <span><span>declarations</span></span></h1>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="TYPE">Types</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="TYPE">
+        <h2 class="tableheader">Types</h2>
+        <div class="table"><a data-name="-709971150%2FClasslikes%2F-163725123" anchor-label="AnnotationConfig" id="-709971150%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-annotation-config/index.html"><span>Annotation</span><wbr><span><span>Config</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-709971150%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="-annotation-config/index.html">AnnotationConfig</a>&nbsp;<span><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-overloads/index.html"><span class="token annotation builtin">JvmOverloads</span></a>&nbsp;</span><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>belowLayerId<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>layerId<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>sourceId<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>annotationSourceOptions<span class="token operator">: </span><a href="-annotation-source-options/index.html">AnnotationSourceOptions</a><span class="token operator">?</span><span class="token operator"> = </span>null</span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Where a manager draws, for the <code class="lang-kotlin">create…AnnotationManager</code> functions. Null fields keep the manager's defaults.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-473136767%2FClasslikes%2F-163725123" anchor-label="AnnotationManager" id="-473136767%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-annotation-manager/index.html"><span>Annotation</span><wbr><span><span>Manager</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-473136767%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">sealed </span><span class="token keyword">class </span><a href="-annotation-manager/index.html">AnnotationManager</a></div><div class="brief "><p class="paragraph">Base of the four annotation managers. Each manager has the same functions:</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="40659041%2FClasslikes%2F-163725123" anchor-label="AnnotationPlugin" id="40659041%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-annotation-plugin/index.html"><span>Annotation</span><wbr><span><span>Plugin</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="40659041%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-annotation-plugin/index.html">AnnotationPlugin</a></div><div class="brief "><p class="paragraph">Creates annotation managers. Each manager draws one kind of annotation in its own layer.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1236708821%2FClasslikes%2F-163725123" anchor-label="AnnotationSourceOptions" id="-1236708821%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-annotation-source-options/index.html"><span>Annotation</span><wbr><span>Source</span><wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1236708821%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="-annotation-source-options/index.html">AnnotationSourceOptions</a>&nbsp;<span><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-overloads/index.html"><span class="token annotation builtin">JvmOverloads</span></a>&nbsp;</span><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>maxZoom<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>buffer<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>lineMetrics<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>tolerance<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token operator">?</span><span class="token operator"> = </span>null</span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Settings for a manager's GeoJSON source, as in the MapLibre style spec. Null keeps MapLibre's default, except that a circle manager's <a href="-annotation-source-options/tolerance.html">tolerance</a> defaults to 0.1 so small circles stay round.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="51353135%2FClasslikes%2F-163725123" anchor-label="GeoCircleAnnotation" id="51353135%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-geo-circle-annotation/index.html"><span>Geo</span><wbr><span>Circle</span><wbr><span><span>Annotation</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="51353135%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-geo-circle-annotation/index.html">GeoCircleAnnotation</a></div><div class="brief "><p class="paragraph">A circle sized in metres, so it keeps its real-world size at every zoom. Created by <a href="-geo-circle-annotation-manager/create.html">GeoCircleAnnotationManager.create</a>; change its properties, then call <a href="-geo-circle-annotation-manager/update.html">GeoCircleAnnotationManager.update</a>. The properties mean the same as in <a href="-geo-circle-annotation-options/index.html">GeoCircleAnnotationOptions</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1621474694%2FClasslikes%2F-163725123" anchor-label="GeoCircleAnnotationManager" id="1621474694%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-geo-circle-annotation-manager/index.html"><span>Geo</span><wbr><span>Circle</span><wbr><span>Annotation</span><wbr><span><span>Manager</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1621474694%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-geo-circle-annotation-manager/index.html">GeoCircleAnnotationManager</a> : <a href="-annotation-manager/index.html">AnnotationManager</a></div><div class="brief "><p class="paragraph">Draws <a href="-geo-circle-annotation/index.html">GeoCircleAnnotation</a>s. Create it with <a href="-annotation-plugin/create-geo-circle-annotation-manager.html">AnnotationPlugin.createGeoCircleAnnotationManager</a>; see <a href="-annotation-manager/index.html">AnnotationManager</a>. It has two layers: the fill, named by <a href="-annotation-config/layer-id.html">AnnotationConfig.layerId</a>, and the stroke above it.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2056239179%2FClasslikes%2F-163725123" anchor-label="GeoCircleAnnotationOptions" id="-2056239179%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-geo-circle-annotation-options/index.html"><span>Geo</span><wbr><span>Circle</span><wbr><span>Annotation</span><wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2056239179%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-geo-circle-annotation-options/index.html">GeoCircleAnnotationOptions</a></div><div class="brief "><p class="paragraph">Builds a <a href="-geo-circle-annotation/index.html">GeoCircleAnnotation</a>. <a href="-geo-circle-annotation-options/with-center.html">withCenter</a> and <a href="-geo-circle-annotation-options/with-radius-meters.html">withRadiusMeters</a> are required. With nothing else set, a circle has no fill and a black 1 dp stroke.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="829193749%2FClasslikes%2F-163725123" anchor-label="IconAnchor" id="829193749%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-icon-anchor/index.html"><span>Icon</span><wbr><span><span>Anchor</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="829193749%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-icon-anchor/index.html">IconAnchor</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-icon-anchor/index.html">IconAnchor</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Which part of a <a href="-point-annotation/index.html">PointAnnotation</a>'s icon sits on its point.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="379988787%2FClasslikes%2F-163725123" anchor-label="IconRotationAlignment" id="379988787%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-icon-rotation-alignment/index.html"><span>Icon</span><wbr><span>Rotation</span><wbr><span><span>Alignment</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="379988787%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-icon-rotation-alignment/index.html">IconRotationAlignment</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-icon-rotation-alignment/index.html">IconRotationAlignment</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">What a <a href="-point-annotation/index.html">PointAnnotation</a>'s rotation is measured against. See <a href="-point-annotation-manager/icon-rotation-alignment.html">PointAnnotationManager.iconRotationAlignment</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1214024001%2FClasslikes%2F-163725123" anchor-label="LineCap" id="1214024001%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-line-cap/index.html"><span>Line</span><wbr><span><span>Cap</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1214024001%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-line-cap/index.html">LineCap</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-line-cap/index.html">LineCap</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">How the ends of a line are drawn.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1887858149%2FClasslikes%2F-163725123" anchor-label="LineJoin" id="1887858149%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-line-join/index.html"><span>Line</span><wbr><span><span>Join</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1887858149%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-line-join/index.html">LineJoin</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-line-join/index.html">LineJoin</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">How the corners of a line are drawn.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="819018392%2FClasslikes%2F-163725123" anchor-label="OnGeoCircleAnnotationClickListener" id="819018392%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-on-geo-circle-annotation-click-listener/index.html"><span>On</span><wbr><span>Geo</span><wbr><span>Circle</span><wbr><span>Annotation</span><wbr><span>Click</span><wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="819018392%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-on-geo-circle-annotation-click-listener/index.html">OnGeoCircleAnnotationClickListener</a></div><div class="brief "><p class="paragraph">Called when a <a href="-geo-circle-annotation/index.html">GeoCircleAnnotation</a> is tapped. Add it with <a href="-geo-circle-annotation-manager/add-click-listener.html">GeoCircleAnnotationManager.addClickListener</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1241098572%2FClasslikes%2F-163725123" anchor-label="OnGeoCircleAnnotationLongClickListener" id="-1241098572%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-on-geo-circle-annotation-long-click-listener/index.html"><span>On</span><wbr><span>Geo</span><wbr><span>Circle</span><wbr><span>Annotation</span><wbr><span>Long</span><wbr><span>Click</span><wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1241098572%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-on-geo-circle-annotation-long-click-listener/index.html">OnGeoCircleAnnotationLongClickListener</a></div><div class="brief "><p class="paragraph">Called when a <a href="-geo-circle-annotation/index.html">GeoCircleAnnotation</a> is long-pressed. Add it with <a href="-geo-circle-annotation-manager/add-long-click-listener.html">GeoCircleAnnotationManager.addLongClickListener</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1235181529%2FClasslikes%2F-163725123" anchor-label="OnPointAnnotationClickListener" id="-1235181529%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-on-point-annotation-click-listener/index.html"><span>On</span><wbr><span>Point</span><wbr><span>Annotation</span><wbr><span>Click</span><wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1235181529%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-on-point-annotation-click-listener/index.html">OnPointAnnotationClickListener</a></div><div class="brief "><p class="paragraph">Called when a <a href="-point-annotation/index.html">PointAnnotation</a> is tapped. Add it with <a href="-point-annotation-manager/add-click-listener.html">PointAnnotationManager.addClickListener</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1933204675%2FClasslikes%2F-163725123" anchor-label="OnPointAnnotationLongClickListener" id="1933204675%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-on-point-annotation-long-click-listener/index.html"><span>On</span><wbr><span>Point</span><wbr><span>Annotation</span><wbr><span>Long</span><wbr><span>Click</span><wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1933204675%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-on-point-annotation-long-click-listener/index.html">OnPointAnnotationLongClickListener</a></div><div class="brief "><p class="paragraph">Called when a <a href="-point-annotation/index.html">PointAnnotation</a> is long-pressed. Add it with <a href="-point-annotation-manager/add-long-click-listener.html">PointAnnotationManager.addLongClickListener</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="845966097%2FClasslikes%2F-163725123" anchor-label="OnPolygonAnnotationClickListener" id="845966097%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-on-polygon-annotation-click-listener/index.html"><span>On</span><wbr><span>Polygon</span><wbr><span>Annotation</span><wbr><span>Click</span><wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="845966097%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-on-polygon-annotation-click-listener/index.html">OnPolygonAnnotationClickListener</a></div><div class="brief "><p class="paragraph">Called when a <a href="-polygon-annotation/index.html">PolygonAnnotation</a> is tapped. Add it with <a href="-polygon-annotation-manager/add-click-listener.html">PolygonAnnotationManager.addClickListener</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="489857709%2FClasslikes%2F-163725123" anchor-label="OnPolygonAnnotationLongClickListener" id="489857709%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-on-polygon-annotation-long-click-listener/index.html"><span>On</span><wbr><span>Polygon</span><wbr><span>Annotation</span><wbr><span>Long</span><wbr><span>Click</span><wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="489857709%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-on-polygon-annotation-long-click-listener/index.html">OnPolygonAnnotationLongClickListener</a></div><div class="brief "><p class="paragraph">Called when a <a href="-polygon-annotation/index.html">PolygonAnnotation</a> is long-pressed. Add it with <a href="-polygon-annotation-manager/add-long-click-listener.html">PolygonAnnotationManager.addLongClickListener</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="179550545%2FClasslikes%2F-163725123" anchor-label="OnPolylineAnnotationClickListener" id="179550545%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-on-polyline-annotation-click-listener/index.html"><span>On</span><wbr><span>Polyline</span><wbr><span>Annotation</span><wbr><span>Click</span><wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="179550545%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-on-polyline-annotation-click-listener/index.html">OnPolylineAnnotationClickListener</a></div><div class="brief "><p class="paragraph">Called when a <a href="-polyline-annotation/index.html">PolylineAnnotation</a> is tapped. Add it with <a href="-polyline-annotation-manager/add-click-listener.html">PolylineAnnotationManager.addClickListener</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-928460563%2FClasslikes%2F-163725123" anchor-label="OnPolylineAnnotationLongClickListener" id="-928460563%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-on-polyline-annotation-long-click-listener/index.html"><span>On</span><wbr><span>Polyline</span><wbr><span>Annotation</span><wbr><span>Long</span><wbr><span>Click</span><wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-928460563%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-on-polyline-annotation-long-click-listener/index.html">OnPolylineAnnotationLongClickListener</a></div><div class="brief "><p class="paragraph">Called when a <a href="-polyline-annotation/index.html">PolylineAnnotation</a> is long-pressed. Add it with <a href="-polyline-annotation-manager/add-long-click-listener.html">PolylineAnnotationManager.addLongClickListener</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1648852160%2FClasslikes%2F-163725123" anchor-label="PointAnnotation" id="1648852160%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-point-annotation/index.html"><span>Point</span><wbr><span><span>Annotation</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1648852160%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-point-annotation/index.html">PointAnnotation</a></div><div class="brief "><p class="paragraph">An icon with an optional label, created by <a href="-point-annotation-manager/create.html">PointAnnotationManager.create</a>. Change its properties, then call <a href="-point-annotation-manager/update.html">PointAnnotationManager.update</a>. The properties mean the same as in <a href="-point-annotation-options/index.html">PointAnnotationOptions</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-362184235%2FClasslikes%2F-163725123" anchor-label="PointAnnotationManager" id="-362184235%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-point-annotation-manager/index.html"><span>Point</span><wbr><span>Annotation</span><wbr><span><span>Manager</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-362184235%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-point-annotation-manager/index.html">PointAnnotationManager</a> : <a href="-annotation-manager/index.html">AnnotationManager</a></div><div class="brief "><p class="paragraph">Draws <a href="-point-annotation/index.html">PointAnnotation</a>s. Create it with <a href="-annotation-plugin/create-point-annotation-manager.html">AnnotationPlugin.createPointAnnotationManager</a>; see <a href="-annotation-manager/index.html">AnnotationManager</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="255069188%2FClasslikes%2F-163725123" anchor-label="PointAnnotationOptions" id="255069188%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-point-annotation-options/index.html"><span>Point</span><wbr><span>Annotation</span><wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="255069188%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-point-annotation-options/index.html">PointAnnotationOptions</a></div><div class="brief "><p class="paragraph">Builds a <a href="-point-annotation/index.html">PointAnnotation</a>. Only <a href="-point-annotation-options/with-point.html">withPoint</a> is required; with no icon set, it shows the default pin.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-404020906%2FClasslikes%2F-163725123" anchor-label="PolygonAnnotation" id="-404020906%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-polygon-annotation/index.html"><span>Polygon</span><wbr><span><span>Annotation</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-404020906%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-polygon-annotation/index.html">PolygonAnnotation</a></div><div class="brief "><p class="paragraph">A filled area, created by <a href="-polygon-annotation-manager/create.html">PolygonAnnotationManager.create</a>. Change its properties, then call <a href="-polygon-annotation-manager/update.html">PolygonAnnotationManager.update</a>. The properties mean the same as in <a href="-polygon-annotation-options/index.html">PolygonAnnotationOptions</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1981130879%2FClasslikes%2F-163725123" anchor-label="PolygonAnnotationManager" id="1981130879%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-polygon-annotation-manager/index.html"><span>Polygon</span><wbr><span>Annotation</span><wbr><span><span>Manager</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1981130879%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-polygon-annotation-manager/index.html">PolygonAnnotationManager</a> : <a href="-annotation-manager/index.html">AnnotationManager</a></div><div class="brief "><p class="paragraph">Draws <a href="-polygon-annotation/index.html">PolygonAnnotation</a>s. Create it with <a href="-annotation-plugin/create-polygon-annotation-manager.html">AnnotationPlugin.createPolygonAnnotationManager</a>; see <a href="-annotation-manager/index.html">AnnotationManager</a>. A press in a hole doesn't count as a press on the polygon.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1696582994%2FClasslikes%2F-163725123" anchor-label="PolygonAnnotationOptions" id="-1696582994%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-polygon-annotation-options/index.html"><span>Polygon</span><wbr><span>Annotation</span><wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1696582994%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-polygon-annotation-options/index.html">PolygonAnnotationOptions</a></div><div class="brief "><p class="paragraph">Builds a <a href="-polygon-annotation/index.html">PolygonAnnotation</a>. Only <a href="-polygon-annotation-options/with-points.html">withPoints</a> is required.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1513430348%2FClasslikes%2F-163725123" anchor-label="PolylineAnnotation" id="-1513430348%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-polyline-annotation/index.html"><span>Polyline</span><wbr><span><span>Annotation</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1513430348%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-polyline-annotation/index.html">PolylineAnnotation</a></div><div class="brief "><p class="paragraph">A line, created by <a href="-polyline-annotation-manager/create.html">PolylineAnnotationManager.create</a>. Change its properties, then call <a href="-polyline-annotation-manager/update.html">PolylineAnnotationManager.update</a>. The properties mean the same as in <a href="-polyline-annotation-options/index.html">PolylineAnnotationOptions</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="383336801%2FClasslikes%2F-163725123" anchor-label="PolylineAnnotationManager" id="383336801%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-polyline-annotation-manager/index.html"><span>Polyline</span><wbr><span>Annotation</span><wbr><span><span>Manager</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="383336801%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-polyline-annotation-manager/index.html">PolylineAnnotationManager</a> : <a href="-annotation-manager/index.html">AnnotationManager</a></div><div class="brief "><p class="paragraph">Draws <a href="-polyline-annotation/index.html">PolylineAnnotation</a>s. Create it with <a href="-annotation-plugin/create-polyline-annotation-manager.html">AnnotationPlugin.createPolylineAnnotationManager</a>; see <a href="-annotation-manager/index.html">AnnotationManager</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1000590224%2FClasslikes%2F-163725123" anchor-label="PolylineAnnotationOptions" id="1000590224%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-polyline-annotation-options/index.html"><span>Polyline</span><wbr><span>Annotation</span><wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1000590224%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-polyline-annotation-options/index.html">PolylineAnnotationOptions</a></div><div class="brief "><p class="paragraph">Builds a <a href="-polyline-annotation/index.html">PolylineAnnotation</a>. Only <a href="-polyline-annotation-options/with-points.html">withPoints</a> is required.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1263313183%2FClasslikes%2F-163725123" anchor-label="TextAnchor" id="-1263313183%2FClasslikes%2F-163725123" data-filterable-set=":neomaps-map/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":neomaps-map/main" data-filterable-set=":neomaps-map/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-text-anchor/index.html"><span>Text</span><wbr><span><span>Anchor</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1263313183%2FClasslikes%2F-163725123"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":neomaps-map/main"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-text-anchor/index.html">TextAnchor</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-text-anchor/index.html">TextAnchor</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Which part of a <a href="-point-annotation/index.html">PointAnnotation</a>'s label sits on its point.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
